@@ -1,0 +1,37 @@
+{
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "finish_reason": "stop",
+      "output_sha256": "f5c38628eac35e7f09b56714a98719ed948272681a31a8f6e1eed10cf2861de3",
+      "validation_errors": []
+    }
+  ],
+  "base_url": "https://api.deepseek.com",
+  "endpoint": "/chat/completions",
+  "finish_reason": "stop",
+  "generated_at": "2026-12-05T08:24:05+00:00",
+  "input_path": "data/latest_candidates.json",
+  "input_sha256": "13966035ac2f3f0f9313c5d94c01bfc0132eb7187ae1b387a313310c4f7583a4",
+  "max_tokens": 16000,
+  "metadata_path": "data/report_runs/2026-12-04-deepseek.json",
+  "model": "deepseek-v4-pro",
+  "output_path": "reports/daily/2026-12-04-finance-github-radar.md",
+  "output_sha256": "f5c38628eac35e7f09b56714a98719ed948272681a31a8f6e1eed10cf2861de3",
+  "prompt_path": ".github/deepseek/prompts/daily_finance_radar.md",
+  "prompt_sha256": "90d34537e219c78968a2ba68093e99190528148a7679d3889fc90f8277c9328f",
+  "provider": "deepseek",
+  "response_id": "4c1a96c2-e442-4abe-8752-c2bd58a88626",
+  "temperature": 0.2,
+  "thinking": "disabled",
+  "usage": {
+    "completion_tokens": 6472,
+    "prompt_cache_hit_tokens": 896,
+    "prompt_cache_miss_tokens": 27408,
+    "prompt_tokens": 28304,
+    "prompt_tokens_details": {
+      "cached_tokens": 896
+    },
+    "total_tokens": 34776
+  }
+}
