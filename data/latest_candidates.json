@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-15T19:54:01+00:00",
-  "current_snapshot": "2026-12-15.json",
-  "baseline_1d": null,
-  "baseline_7d": "2026-12-08.json",
-  "count": 51,
+  "generated_at": "2026-12-17T06:32:13+00:00",
+  "current_snapshot": "2026-12-16.json",
+  "baseline_1d": "2026-12-15.json",
+  "baseline_7d": "2026-12-09.json",
+  "count": 52,
   "ranking_config": {
     "version": "v0.1",
     "output_count": 80,
@@ -17,9 +17,9 @@
       "name": "awesome-design-md",
       "html_url": "https://github.com/VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "stars": 140885,
-      "forks": 15265,
-      "watchers": 140885,
+      "stars": 141667,
+      "forks": 15319,
+      "watchers": 141667,
       "open_issues": 310,
       "language": null,
       "topics": [
@@ -37,14 +37,14 @@
       "archived": false,
       "fork": false,
       "created_at": "2026-03-31T16:37:01Z",
-      "updated_at": "2026-12-15T19:46:51Z",
+      "updated_at": "2026-12-17T06:22:04Z",
       "pushed_at": "2026-12-11T11:18:58Z",
       "matched_queries": [
-        "\"crypto trading\" in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "fintech in:name,description,readme archived:false fork:false pushed:>2025-06-15"
+        "\"crypto trading\" in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "fintech in:name,description,readme archived:false fork:false pushed:>2025-06-17"
       ],
-      "star_delta_1d": null,
-      "star_delta_7d": 2994,
+      "star_delta_1d": 782,
+      "star_delta_7d": 3131,
       "star_delta_30d": null,
       "category_guess": [
         "crypto_trading",
@@ -54,9 +54,10 @@
         "crypto_related"
       ],
       "risk_level": "中",
-      "hot_score": 170.08,
+      "hot_score": 194.91,
       "ranking_reasons": [
-        "7 日涨星 +2994",
+        "24 小时涨星 +782",
+        "7 日涨星 +3131",
         "总 star 数较高",
         "近 30 天有 push",
         "匹配分类：crypto_trading、fintech_product",
@@ -71,10 +72,10 @@
       "name": "ui-ux-pro-max-skill",
       "html_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "stars": 164095,
-      "forks": 17224,
-      "watchers": 164095,
-      "open_issues": 96,
+      "stars": 164686,
+      "forks": 17281,
+      "watchers": 164686,
+      "open_issues": 92,
       "language": "Python",
       "topics": [
         "ai-skills",
@@ -101,22 +102,23 @@
       "archived": false,
       "fork": false,
       "created_at": "2025-11-30T11:36:31Z",
-      "updated_at": "2026-12-15T19:48:33Z",
-      "pushed_at": "2026-12-15T19:05:39Z",
+      "updated_at": "2026-12-17T06:22:29Z",
+      "pushed_at": "2026-12-17T04:04:59Z",
       "matched_queries": [
-        "fintech in:name,description,readme archived:false fork:false pushed:>2025-06-15"
+        "fintech in:name,description,readme archived:false fork:false pushed:>2025-06-17"
       ],
-      "star_delta_1d": null,
-      "star_delta_7d": 2634,
+      "star_delta_1d": 591,
+      "star_delta_7d": 2635,
       "star_delta_30d": null,
       "category_guess": [
         "fintech_product"
       ],
       "risk_flags": [],
       "risk_level": "低",
-      "hot_score": 169.54,
+      "hot_score": 194.55,
       "ranking_reasons": [
-        "7 日涨星 +2634",
+        "24 小时涨星 +591",
+        "7 日涨星 +2635",
         "总 star 数较高",
         "近 30 天有 push",
         "匹配分类：fintech_product"
@@ -130,33 +132,34 @@
       "name": "magnitude",
       "html_url": "https://github.com/magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "stars": 20375,
-      "forks": 1680,
-      "watchers": 20375,
-      "open_issues": 99,
+      "stars": 21358,
+      "forks": 1747,
+      "watchers": 21358,
+      "open_issues": 107,
       "language": "Rust",
       "topics": [],
       "license": "Apache-2.0",
       "archived": false,
       "fork": false,
       "created_at": "2026-06-12T09:06:26Z",
-      "updated_at": "2026-12-15T19:44:57Z",
-      "pushed_at": "2026-12-15T19:24:14Z",
+      "updated_at": "2026-12-17T06:21:24Z",
+      "pushed_at": "2026-12-17T04:33:55Z",
       "matched_queries": [
-        "quant in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "quant in:name,description,readme language:Rust archived:false fork:false pushed:>2025-06-15"
+        "quant in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "quant in:name,description,readme language:Rust archived:false fork:false pushed:>2025-06-17"
       ],
-      "star_delta_1d": null,
-      "star_delta_7d": 6393,
+      "star_delta_1d": 983,
+      "star_delta_7d": 5476,
       "star_delta_30d": null,
       "category_guess": [
         "quant_research"
       ],
       "risk_flags": [],
       "risk_level": "低",
-      "hot_score": 165.44,
+      "hot_score": 190.55,
       "ranking_reasons": [
-        "7 日涨星 +6393",
+        "24 小时涨星 +983",
+        "7 日涨星 +5476",
         "总 star 数较高",
         "近 30 天有 push",
         "匹配分类：quant_research"
@@ -170,25 +173,25 @@
       "name": "plugins",
       "html_url": "https://github.com/cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
-      "stars": 25265,
-      "forks": 2928,
-      "watchers": 25265,
-      "open_issues": 802,
+      "stars": 25749,
+      "forks": 2948,
+      "watchers": 25749,
+      "open_issues": 805,
       "language": "TypeScript",
       "topics": [],
       "license": null,
       "archived": false,
       "fork": false,
       "created_at": "2026-01-23T01:57:42Z",
-      "updated_at": "2026-12-15T19:46:20Z",
-      "pushed_at": "2026-12-15T19:14:45Z",
+      "updated_at": "2026-12-17T06:24:49Z",
+      "pushed_at": "2026-12-16T23:48:39Z",
       "matched_queries": [
-        "backtest in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "backtesting in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "backtesting in:name,description,readme language:TypeScript archived:false fork:false pushed:>2025-06-15"
+        "backtest in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "backtesting in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "backtesting in:name,description,readme language:TypeScript archived:false fork:false pushed:>2025-06-17"
       ],
-      "star_delta_1d": null,
-      "star_delta_7d": 2599,
+      "star_delta_1d": 484,
+      "star_delta_7d": 2770,
       "star_delta_30d": null,
       "category_guess": [
         "backtesting"
@@ -198,9 +201,10 @@
         "risk_keyword_low"
       ],
       "risk_level": "低",
-      "hot_score": 164.47,
+      "hot_score": 189.47,
       "ranking_reasons": [
-        "7 日涨星 +2599",
+        "24 小时涨星 +484",
+        "7 日涨星 +2770",
         "总 star 数较高",
         "近 30 天有 push",
         "匹配分类：backtesting",
@@ -215,10 +219,10 @@
       "name": "locally-uncensored",
       "html_url": "https://github.com/PurpleDoubleD/locally-uncensored",
       "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
-      "stars": 9315,
-      "forks": 1198,
-      "watchers": 9315,
-      "open_issues": 51,
+      "stars": 9677,
+      "forks": 1239,
+      "watchers": 9677,
+      "open_issues": 56,
       "language": "TypeScript",
       "topics": [
         "agent",
@@ -246,13 +250,13 @@
       "archived": false,
       "fork": false,
       "created_at": "2026-03-24T21:52:47Z",
-      "updated_at": "2026-12-15T19:46:46Z",
-      "pushed_at": "2026-12-15T18:27:23Z",
+      "updated_at": "2026-12-17T06:16:34Z",
+      "pushed_at": "2026-12-15T23:17:18Z",
       "matched_queries": [
-        "quant in:name,description,readme language:TypeScript archived:false fork:false pushed:>2025-06-15"
+        "quant in:name,description,readme language:TypeScript archived:false fork:false pushed:>2025-06-17"
       ],
-      "star_delta_1d": null,
-      "star_delta_7d": 3577,
+      "star_delta_1d": 362,
+      "star_delta_7d": 2727,
       "star_delta_30d": null,
       "category_guess": [
         "ai_trading",
@@ -260,65 +264,15 @@
       ],
       "risk_flags": [],
       "risk_level": "低",
-      "hot_score": 162.35,
+      "hot_score": 187.31,
       "ranking_reasons": [
-        "7 日涨星 +3577",
+        "24 小时涨星 +362",
+        "7 日涨星 +2727",
         "总 star 数较高",
         "近 30 天有 push",
         "匹配分类：ai_trading、quant_research"
       ],
       "rank": 5
-    },
-    {
-      "id": 1488329923,
-      "full_name": "RitOnchain/awesome-claude-trading",
-      "owner": "RitOnchain",
-      "name": "awesome-claude-trading",
-      "html_url": "https://github.com/RitOnchain/awesome-claude-trading",
-      "description": "Curated list of awesome Claude trading resources.",
-      "stars": 4623,
-      "forks": 688,
-      "watchers": 4623,
-      "open_issues": 20,
-      "language": "Python",
-      "topics": [
-        "algorithmic-trading",
-        "claude"
-      ],
-      "license": "Other",
-      "archived": false,
-      "fork": false,
-      "created_at": "2026-12-08T10:52:45Z",
-      "updated_at": "2026-12-15T18:49:25Z",
-      "pushed_at": "2026-12-09T10:21:23Z",
-      "matched_queries": [
-        "\"ai trading\" in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "backtesting in:name,description,readme language:Python archived:false fork:false pushed:>2025-06-15",
-        "quant in:name,description,readme language:Python archived:false fork:false pushed:>2025-06-15",
-        "topic:algorithmic-trading archived:false fork:false pushed:>2025-06-15"
-      ],
-      "star_delta_1d": null,
-      "star_delta_7d": 2241,
-      "star_delta_30d": null,
-      "category_guess": [
-        "ai_trading",
-        "backtesting",
-        "quant_research"
-      ],
-      "risk_flags": [
-        "likely_research_tool",
-        "risk_keyword_low"
-      ],
-      "risk_level": "低",
-      "hot_score": 150.24,
-      "ranking_reasons": [
-        "7 日涨星 +2241",
-        "总 star 数较高",
-        "近 30 天有 push",
-        "匹配分类：ai_trading、backtesting、quant_research",
-        "包含风险或用途标记：likely_research_tool、risk_keyword_low"
-      ],
-      "rank": 6
     },
     {
       "id": 36633370,
@@ -327,9 +281,9 @@
       "name": "awesome-selfhosted",
       "html_url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
       "description": "A list of Free Software network services and web applications which can be hosted on your own servers",
-      "stars": 346528,
-      "forks": 16163,
-      "watchers": 346528,
+      "stars": 346974,
+      "forks": 16178,
+      "watchers": 346974,
       "open_issues": 0,
       "language": null,
       "topics": [
@@ -346,13 +300,13 @@
       "archived": false,
       "fork": false,
       "created_at": "2015-06-01T02:33:17Z",
-      "updated_at": "2026-12-15T19:46:12Z",
-      "pushed_at": "2026-12-13T11:57:48Z",
+      "updated_at": "2026-12-17T06:20:38Z",
+      "pushed_at": "2026-12-16T16:01:48Z",
       "matched_queries": [
-        "\"trading bot\" in:name,description,readme archived:false fork:false pushed:>2025-06-15"
+        "\"trading bot\" in:name,description,readme archived:false fork:false pushed:>2025-06-17"
       ],
-      "star_delta_1d": null,
-      "star_delta_7d": 1950,
+      "star_delta_1d": 446,
+      "star_delta_7d": 2057,
       "star_delta_30d": null,
       "category_guess": [
         "trading_bot"
@@ -361,15 +315,16 @@
         "trading_bot"
       ],
       "risk_level": "中",
-      "hot_score": 143.36,
+      "hot_score": 173.9,
       "ranking_reasons": [
-        "7 日涨星 +1950",
+        "24 小时涨星 +446",
+        "7 日涨星 +2057",
         "总 star 数较高",
         "近 30 天有 push",
         "匹配分类：trading_bot",
         "包含风险或用途标记：trading_bot"
       ],
-      "rank": 7
+      "rank": 6
     },
     {
       "id": 1229774092,
@@ -377,11 +332,11 @@
       "owner": "elementalsouls",
       "name": "Claude-BugHunter",
       "html_url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "stars": 38635,
-      "forks": 3605,
-      "watchers": 38635,
-      "open_issues": 14,
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "stars": 39052,
+      "forks": 3621,
+      "watchers": 39052,
+      "open_issues": 13,
       "language": "Python",
       "topics": [
         "ai-security",
@@ -405,85 +360,142 @@
       "archived": false,
       "fork": false,
       "created_at": "2026-05-05T11:22:32Z",
-      "updated_at": "2026-12-15T19:46:22Z",
-      "pushed_at": "2026-12-15T08:36:40Z",
+      "updated_at": "2026-12-17T06:22:10Z",
+      "pushed_at": "2026-12-17T04:29:10Z",
       "matched_queries": [
-        "fintech in:name,description,readme archived:false fork:false pushed:>2025-06-15"
+        "fintech in:name,description,readme archived:false fork:false pushed:>2025-06-17"
       ],
-      "star_delta_1d": null,
-      "star_delta_7d": 1754,
+      "star_delta_1d": 417,
+      "star_delta_7d": 1797,
       "star_delta_30d": null,
       "category_guess": [
         "fintech_product"
       ],
       "risk_flags": [],
       "risk_level": "低",
-      "hot_score": 129.62,
+      "hot_score": 156.82,
       "ranking_reasons": [
-        "7 日涨星 +1754",
+        "24 小时涨星 +417",
+        "7 日涨星 +1797",
         "总 star 数较高",
         "近 30 天有 push",
         "匹配分类：fintech_product"
       ],
-      "rank": 8
+      "rank": 7
     },
     {
-      "id": 1468649172,
-      "full_name": "DeadInternetStudios/100x-engineer-skill",
-      "owner": "DeadInternetStudios",
-      "name": "100x-engineer-skill",
-      "html_url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-      "stars": 7305,
-      "forks": 534,
-      "watchers": 7305,
-      "open_issues": 0,
-      "language": "JavaScript",
+      "id": 1490501084,
+      "full_name": "51bodila/quant-trading-math",
+      "owner": "51bodila",
+      "name": "quant-trading-math",
+      "html_url": "https://github.com/51bodila/quant-trading-math",
+      "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+      "stars": 4056,
+      "forks": 885,
+      "watchers": 4056,
+      "open_issues": 8,
+      "language": "Python",
       "topics": [
-        "agent-skill",
-        "agent-tools",
-        "agentic-engineering",
-        "ai-agent-skills",
-        "ai-code-review",
-        "ai-coding-agent",
-        "ai-skills",
-        "claude-code-plugins",
-        "claude-code-skill",
-        "codex-cli",
-        "codex-skill",
-        "cursor-ai",
-        "formal-methods",
-        "formal-verification",
-        "model-checking",
-        "openai-codex",
-        "property-based-testing",
-        "skill-library",
-        "verification",
-        "windsurf"
+        "algorithmic-trading",
+        "black-scholes",
+        "python",
+        "quant",
+        "quant-interview",
+        "quantitative-finance"
       ],
       "license": "MIT",
       "archived": false,
       "fork": false,
-      "created_at": "2026-11-23T11:06:07Z",
-      "updated_at": "2026-12-15T19:47:42Z",
-      "pushed_at": "2026-12-14T22:52:48Z",
+      "created_at": "2026-12-09T22:03:13Z",
+      "updated_at": "2026-12-17T05:32:07Z",
+      "pushed_at": "2026-12-10T17:31:23Z",
       "matched_queries": [
-        "quant in:name,description,readme language:JavaScript archived:false fork:false pushed:>2025-06-15"
+        "\"order book\" in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "\"trading bot\" in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "backtesting in:name,description,readme language:Python archived:false fork:false pushed:>2025-06-17",
+        "topic:algorithmic-trading archived:false fork:false pushed:>2025-06-17",
+        "topic:quant archived:false fork:false pushed:>2025-06-17",
+        "topic:quantitative-finance archived:false fork:false pushed:>2025-06-17"
       ],
-      "star_delta_1d": null,
-      "star_delta_7d": 1551,
+      "star_delta_1d": 80,
+      "star_delta_7d": 1833,
       "star_delta_30d": null,
       "category_guess": [
-        "quant_research"
+        "backtesting",
+        "quant_research",
+        "trading_bot",
+        "trading_infra"
       ],
-      "risk_flags": [],
-      "risk_level": "低",
-      "hot_score": 116.92,
+      "risk_flags": [
+        "likely_research_tool",
+        "risk_keyword_low",
+        "trading_bot"
+      ],
+      "risk_level": "中",
+      "hot_score": 149.76,
       "ranking_reasons": [
-        "7 日涨星 +1551",
+        "24 小时涨星 +80",
+        "7 日涨星 +1833",
         "总 star 数较高",
         "近 30 天有 push",
-        "匹配分类：quant_research"
+        "匹配分类：backtesting、quant_research、trading_bot",
+        "包含风险或用途标记：likely_research_tool、risk_keyword_low、trading_bot"
+      ],
+      "rank": 8
+    },
+    {
+      "id": 1263497845,
+      "full_name": "Hithink-Tech-Org/Financial-API",
+      "owner": "Hithink-Tech-Org",
+      "name": "Financial-API",
+      "html_url": "https://github.com/Hithink-Tech-Org/Financial-API",
+      "description": "同花顺官方 A股金融数据服务，提供股票实时行情、历史行情、财务报表、指数、板块、涨停等数据，适用于 AI Agent、量化研究和应用开发，支持 API、MCP、CLI 和 Python。Official Tonghuashun (HiThink) A-share financial data service providing real-time and historical stock market data, financial statements, indices, sectors and limit-up data for AI agents, quantitative research and application development.",
+      "stars": 6588,
+      "forks": 605,
+      "watchers": 6588,
+      "open_issues": 59,
+      "language": "HTML",
+      "topics": [
+        "a-share",
+        "ai-agent",
+        "china-stock-market",
+        "cli",
+        "duckdb",
+        "financial-data",
+        "mcp",
+        "npm-package",
+        "quantitative-finance",
+        "rest-api"
+      ],
+      "license": "MIT",
+      "archived": false,
+      "fork": false,
+      "created_at": "2026-06-09T02:28:17Z",
+      "updated_at": "2026-12-17T06:24:45Z",
+      "pushed_at": "2026-12-14T12:31:46Z",
+      "matched_queries": [
+        "topic:quantitative-finance archived:false fork:false pushed:>2025-06-17"
+      ],
+      "star_delta_1d": 789,
+      "star_delta_7d": 1716,
+      "star_delta_30d": null,
+      "category_guess": [
+        "data_engineering",
+        "quant_research",
+        "trading_infra"
+      ],
+      "risk_flags": [
+        "likely_research_tool"
+      ],
+      "risk_level": "低",
+      "hot_score": 147.53,
+      "ranking_reasons": [
+        "24 小时涨星 +789",
+        "7 日涨星 +1716",
+        "总 star 数较高",
+        "近 30 天有 push",
+        "匹配分类：data_engineering、quant_research、trading_infra",
+        "包含风险或用途标记：likely_research_tool"
       ],
       "rank": 9
     },
@@ -494,10 +506,10 @@
       "name": "awesome-python",
       "html_url": "https://github.com/vinta/awesome-python",
       "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
-      "stars": 340299,
-      "forks": 29237,
-      "watchers": 340299,
-      "open_issues": 21,
+      "stars": 340566,
+      "forks": 29246,
+      "watchers": 340566,
+      "open_issues": 24,
       "language": "Python",
       "topics": [
         "awesome",
@@ -511,28 +523,143 @@
       "archived": false,
       "fork": false,
       "created_at": "2014-06-27T21:00:06Z",
-      "updated_at": "2026-12-15T19:47:06Z",
+      "updated_at": "2026-12-17T06:20:29Z",
       "pushed_at": "2026-12-10T19:51:30Z",
       "matched_queries": [
-        "quant in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "quant in:name,description,readme language:Python archived:false fork:false pushed:>2025-06-15"
+        "quant in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "quant in:name,description,readme language:Python archived:false fork:false pushed:>2025-06-17"
       ],
-      "star_delta_1d": null,
-      "star_delta_7d": 1328,
+      "star_delta_1d": 267,
+      "star_delta_7d": 1385,
       "star_delta_30d": null,
       "category_guess": [
         "quant_research"
       ],
       "risk_flags": [],
       "risk_level": "低",
-      "hot_score": 112.44,
+      "hot_score": 140.13,
       "ranking_reasons": [
-        "7 日涨星 +1328",
+        "24 小时涨星 +267",
+        "7 日涨星 +1385",
         "总 star 数较高",
         "近 30 天有 push",
         "匹配分类：quant_research"
       ],
       "rank": 10
+    },
+    {
+      "id": 21540759,
+      "full_name": "avelino/awesome-go",
+      "owner": "avelino",
+      "name": "awesome-go",
+      "html_url": "https://github.com/avelino/awesome-go",
+      "description": "A curated list of awesome Go frameworks, libraries and software",
+      "stars": 199997,
+      "forks": 13862,
+      "watchers": 199997,
+      "open_issues": 79,
+      "language": "Go",
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "go",
+        "golang",
+        "golang-library",
+        "hacktoberfest"
+      ],
+      "license": "MIT",
+      "archived": false,
+      "fork": false,
+      "created_at": "2014-07-06T13:42:15Z",
+      "updated_at": "2026-12-17T06:27:11Z",
+      "pushed_at": "2026-12-16T23:18:59Z",
+      "matched_queries": [
+        "\"crypto trading\" in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "\"order book\" in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "\"trading bot\" in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "backtest in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "backtesting in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "backtesting in:name,description,readme language:Go archived:false fork:false pushed:>2025-06-17",
+        "orderbook in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "volatility in:name,description,readme archived:false fork:false pushed:>2025-06-17"
+      ],
+      "star_delta_1d": 237,
+      "star_delta_7d": 1216,
+      "star_delta_30d": null,
+      "category_guess": [
+        "backtesting",
+        "crypto_trading",
+        "risk_management",
+        "trading_bot",
+        "trading_infra"
+      ],
+      "risk_flags": [
+        "crypto_related",
+        "likely_research_tool",
+        "risk_keyword_low",
+        "trading_bot"
+      ],
+      "risk_level": "中",
+      "hot_score": 130.56,
+      "ranking_reasons": [
+        "24 小时涨星 +237",
+        "7 日涨星 +1216",
+        "总 star 数较高",
+        "近 30 天有 push",
+        "匹配分类：backtesting、crypto_trading、risk_management",
+        "包含风险或用途标记：crypto_related、likely_research_tool、risk_keyword_low"
+      ],
+      "rank": 11
+    },
+    {
+      "id": 132750724,
+      "full_name": "codecrafters-io/build-your-own-x",
+      "owner": "codecrafters-io",
+      "name": "build-your-own-x",
+      "html_url": "https://github.com/codecrafters-io/build-your-own-x",
+      "description": "Master programming by recreating your favorite technologies from scratch.",
+      "stars": 569641,
+      "forks": 53141,
+      "watchers": 569641,
+      "open_issues": 663,
+      "language": "Markdown",
+      "topics": [
+        "awesome-list",
+        "free",
+        "programming",
+        "tutorial-code",
+        "tutorial-exercises",
+        "tutorials"
+      ],
+      "license": null,
+      "archived": false,
+      "fork": false,
+      "created_at": "2018-05-09T12:03:18Z",
+      "updated_at": "2026-12-17T06:24:19Z",
+      "pushed_at": "2026-11-19T05:32:02Z",
+      "matched_queries": [
+        "\"trading bot\" in:name,description,readme archived:false fork:false pushed:>2025-06-17"
+      ],
+      "star_delta_1d": 289,
+      "star_delta_7d": 1141,
+      "star_delta_30d": null,
+      "category_guess": [
+        "trading_bot"
+      ],
+      "risk_flags": [
+        "trading_bot"
+      ],
+      "risk_level": "中",
+      "hot_score": 127.16,
+      "ranking_reasons": [
+        "24 小时涨星 +289",
+        "7 日涨星 +1141",
+        "总 star 数较高",
+        "近 30 天有 push",
+        "匹配分类：trading_bot",
+        "包含风险或用途标记：trading_bot"
+      ],
+      "rank": 12
     },
     {
       "id": 54346799,
@@ -541,10 +668,10 @@
       "name": "public-apis",
       "html_url": "https://github.com/public-apis/public-apis",
       "description": "A collective list of free APIs",
-      "stars": 504999,
-      "forks": 57359,
-      "watchers": 504999,
-      "open_issues": 3632,
+      "stars": 505207,
+      "forks": 57404,
+      "watchers": 505207,
+      "open_issues": 3679,
       "language": "Python",
       "topics": [
         "api",
@@ -565,18 +692,18 @@
       "archived": false,
       "fork": false,
       "created_at": "2016-03-20T23:49:42Z",
-      "updated_at": "2026-12-15T19:35:49Z",
+      "updated_at": "2026-12-17T06:26:14Z",
       "pushed_at": "2026-12-13T19:53:29Z",
       "matched_queries": [
-        "\"algorithmic trading\" in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "\"crypto trading\" in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "\"order book\" in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "\"portfolio optimization\" in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "\"quantitative finance\" in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "volatility in:name,description,readme archived:false fork:false pushed:>2025-06-15"
+        "\"algorithmic trading\" in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "\"crypto trading\" in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "\"order book\" in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "\"portfolio optimization\" in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "\"quantitative finance\" in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "volatility in:name,description,readme archived:false fork:false pushed:>2025-06-17"
       ],
-      "star_delta_1d": null,
-      "star_delta_7d": 1130,
+      "star_delta_1d": 208,
+      "star_delta_7d": 1090,
       "star_delta_30d": null,
       "category_guess": [
         "crypto_trading",
@@ -589,125 +716,14 @@
         "likely_research_tool"
       ],
       "risk_level": "中",
-      "hot_score": 104.31,
+      "hot_score": 127.15,
       "ranking_reasons": [
-        "7 日涨星 +1130",
+        "24 小时涨星 +208",
+        "7 日涨星 +1090",
         "总 star 数较高",
         "近 30 天有 push",
         "匹配分类：crypto_trading、quant_research、risk_management",
         "包含风险或用途标记：crypto_related、likely_research_tool"
-      ],
-      "rank": 11
-    },
-    {
-      "id": 21540759,
-      "full_name": "avelino/awesome-go",
-      "owner": "avelino",
-      "name": "awesome-go",
-      "html_url": "https://github.com/avelino/awesome-go",
-      "description": "A curated list of awesome Go frameworks, libraries and software",
-      "stars": 199760,
-      "forks": 13874,
-      "watchers": 199760,
-      "open_issues": 77,
-      "language": "Go",
-      "topics": [
-        "awesome",
-        "awesome-list",
-        "go",
-        "golang",
-        "golang-library",
-        "hacktoberfest"
-      ],
-      "license": "MIT",
-      "archived": false,
-      "fork": false,
-      "created_at": "2014-07-06T13:42:15Z",
-      "updated_at": "2026-12-15T19:47:26Z",
-      "pushed_at": "2026-12-15T07:10:56Z",
-      "matched_queries": [
-        "\"crypto trading\" in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "\"order book\" in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "\"trading bot\" in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "backtest in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "backtesting in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "backtesting in:name,description,readme language:Go archived:false fork:false pushed:>2025-06-15",
-        "orderbook in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "volatility in:name,description,readme archived:false fork:false pushed:>2025-06-15"
-      ],
-      "star_delta_1d": null,
-      "star_delta_7d": 1167,
-      "star_delta_30d": null,
-      "category_guess": [
-        "backtesting",
-        "crypto_trading",
-        "risk_management",
-        "trading_bot",
-        "trading_infra"
-      ],
-      "risk_flags": [
-        "crypto_related",
-        "likely_research_tool",
-        "risk_keyword_low",
-        "trading_bot"
-      ],
-      "risk_level": "中",
-      "hot_score": 103.08,
-      "ranking_reasons": [
-        "7 日涨星 +1167",
-        "总 star 数较高",
-        "近 30 天有 push",
-        "匹配分类：backtesting、crypto_trading、risk_management",
-        "包含风险或用途标记：crypto_related、likely_research_tool、risk_keyword_low"
-      ],
-      "rank": 12
-    },
-    {
-      "id": 132750724,
-      "full_name": "codecrafters-io/build-your-own-x",
-      "owner": "codecrafters-io",
-      "name": "build-your-own-x",
-      "html_url": "https://github.com/codecrafters-io/build-your-own-x",
-      "description": "Master programming by recreating your favorite technologies from scratch.",
-      "stars": 569352,
-      "forks": 53118,
-      "watchers": 569352,
-      "open_issues": 663,
-      "language": "Markdown",
-      "topics": [
-        "awesome-list",
-        "free",
-        "programming",
-        "tutorial-code",
-        "tutorial-exercises",
-        "tutorials"
-      ],
-      "license": null,
-      "archived": false,
-      "fork": false,
-      "created_at": "2018-05-09T12:03:18Z",
-      "updated_at": "2026-12-15T19:47:32Z",
-      "pushed_at": "2026-11-19T05:32:02Z",
-      "matched_queries": [
-        "\"trading bot\" in:name,description,readme archived:false fork:false pushed:>2025-06-15"
-      ],
-      "star_delta_1d": null,
-      "star_delta_7d": 1103,
-      "star_delta_30d": null,
-      "category_guess": [
-        "trading_bot"
-      ],
-      "risk_flags": [
-        "trading_bot"
-      ],
-      "risk_level": "中",
-      "hot_score": 100.42,
-      "ranking_reasons": [
-        "7 日涨星 +1103",
-        "总 star 数较高",
-        "近 30 天有 push",
-        "匹配分类：trading_bot",
-        "包含风险或用途标记：trading_bot"
       ],
       "rank": 13
     },
@@ -718,37 +734,85 @@
       "name": "colibri",
       "html_url": "https://github.com/JustVugg/colibri",
       "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
-      "stars": 56568,
-      "forks": 6877,
-      "watchers": 56568,
-      "open_issues": 274,
+      "stars": 56862,
+      "forks": 6863,
+      "watchers": 56862,
+      "open_issues": 283,
       "language": "C",
       "topics": [],
       "license": "Apache-2.0",
       "archived": false,
       "fork": false,
       "created_at": "2026-07-01T12:27:49Z",
-      "updated_at": "2026-12-15T19:48:35Z",
+      "updated_at": "2026-12-17T06:12:32Z",
       "pushed_at": "2026-12-15T17:34:10Z",
       "matched_queries": [
-        "quant in:name,description,readme archived:false fork:false pushed:>2025-06-15"
+        "quant in:name,description,readme archived:false fork:false pushed:>2025-06-17"
       ],
-      "star_delta_1d": null,
-      "star_delta_7d": 1005,
+      "star_delta_1d": 294,
+      "star_delta_7d": 1130,
       "star_delta_30d": null,
       "category_guess": [
         "quant_research"
       ],
       "risk_flags": [],
       "risk_level": "低",
-      "hot_score": 94.39,
+      "hot_score": 125.46,
       "ranking_reasons": [
-        "7 日涨星 +1005",
+        "24 小时涨星 +294",
+        "7 日涨星 +1130",
         "总 star 数较高",
         "近 30 天有 push",
         "匹配分类：quant_research"
       ],
       "rank": 14
+    },
+    {
+      "id": 1011567289,
+      "full_name": "shiyu-coder/Kronos",
+      "owner": "shiyu-coder",
+      "name": "Kronos",
+      "html_url": "https://github.com/shiyu-coder/Kronos",
+      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "stars": 49873,
+      "forks": 8193,
+      "watchers": 49873,
+      "open_issues": 317,
+      "language": "Python",
+      "topics": [],
+      "license": "MIT",
+      "archived": false,
+      "fork": false,
+      "created_at": "2025-07-01T02:54:32Z",
+      "updated_at": "2026-12-17T06:27:26Z",
+      "pushed_at": "2026-04-13T12:38:49Z",
+      "matched_queries": [
+        "\"portfolio optimization\" in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "backtest in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "backtesting in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "backtesting in:name,description,readme language:Python archived:false fork:false pushed:>2025-06-17"
+      ],
+      "star_delta_1d": 472,
+      "star_delta_7d": 1188,
+      "star_delta_30d": null,
+      "category_guess": [
+        "backtesting",
+        "quant_research"
+      ],
+      "risk_flags": [
+        "likely_research_tool",
+        "risk_keyword_low"
+      ],
+      "risk_level": "低",
+      "hot_score": 115.72,
+      "ranking_reasons": [
+        "24 小时涨星 +472",
+        "7 日涨星 +1188",
+        "总 star 数较高",
+        "匹配分类：backtesting、quant_research",
+        "包含风险或用途标记：likely_research_tool、risk_keyword_low"
+      ],
+      "rank": 15
     },
     {
       "id": 1189825116,
@@ -757,9 +821,9 @@
       "name": "modern-web-guidance",
       "html_url": "https://github.com/GoogleChrome/modern-web-guidance",
       "description": "Keep your coding agent up to date with the latest web best practices",
-      "stars": 30825,
-      "forks": 1372,
-      "watchers": 30825,
+      "stars": 30978,
+      "forks": 1387,
+      "watchers": 30978,
       "open_issues": 1,
       "language": null,
       "topics": [],
@@ -767,201 +831,28 @@
       "archived": false,
       "fork": false,
       "created_at": "2026-03-23T17:49:14Z",
-      "updated_at": "2026-12-15T19:39:38Z",
+      "updated_at": "2026-12-17T06:26:05Z",
       "pushed_at": "2026-12-14T14:55:30Z",
       "matched_queries": [
-        "volatility in:name,description,readme archived:false fork:false pushed:>2025-06-15"
+        "volatility in:name,description,readme archived:false fork:false pushed:>2025-06-17"
       ],
-      "star_delta_1d": null,
-      "star_delta_7d": 975,
+      "star_delta_1d": 153,
+      "star_delta_7d": 928,
       "star_delta_30d": null,
       "category_guess": [
         "risk_management"
       ],
       "risk_flags": [],
       "risk_level": "低",
-      "hot_score": 88.68,
+      "hot_score": 111.17,
       "ranking_reasons": [
-        "7 日涨星 +975",
+        "24 小时涨星 +153",
+        "7 日涨星 +928",
         "总 star 数较高",
         "近 30 天有 push",
         "匹配分类：risk_management"
       ],
-      "rank": 15
-    },
-    {
-      "id": 1336502227,
-      "full_name": "CopilotKit/OpenBot",
-      "owner": "CopilotKit",
-      "name": "OpenBot",
-      "html_url": "https://github.com/CopilotKit/OpenBot",
-      "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
-      "stars": 15817,
-      "forks": 2056,
-      "watchers": 15817,
-      "open_issues": 405,
-      "language": "TypeScript",
-      "topics": [
-        "ag-ui",
-        "agent-governance",
-        "ai-agents",
-        "browser-automation",
-        "copilotkit",
-        "generative-ui",
-        "mcp"
-      ],
-      "license": "MIT",
-      "archived": false,
-      "fork": false,
-      "created_at": "2026-08-17T00:44:59Z",
-      "updated_at": "2026-12-15T19:50:00Z",
-      "pushed_at": "2026-12-15T19:49:15Z",
-      "matched_queries": [
-        "fintech in:name,description,readme archived:false fork:false pushed:>2025-06-15"
-      ],
-      "star_delta_1d": null,
-      "star_delta_7d": 860,
-      "star_delta_30d": null,
-      "category_guess": [
-        "fintech_product",
-        "trading_bot"
-      ],
-      "risk_flags": [
-        "trading_bot"
-      ],
-      "risk_level": "中",
-      "hot_score": 83.97,
-      "ranking_reasons": [
-        "7 日涨星 +860",
-        "总 star 数较高",
-        "近 30 天有 push",
-        "匹配分类：fintech_product、trading_bot",
-        "包含风险或用途标记：trading_bot"
-      ],
       "rank": 16
-    },
-    {
-      "id": 1263497845,
-      "full_name": "Hithink-Tech-Org/Financial-API",
-      "owner": "Hithink-Tech-Org",
-      "name": "Financial-API",
-      "html_url": "https://github.com/Hithink-Tech-Org/Financial-API",
-      "description": "同花顺官方 A股金融数据服务，提供股票实时行情、历史行情、财务报表、指数、板块、涨停等数据，适用于 AI Agent、量化研究和应用开发，支持 API、MCP、CLI 和 Python。Official Tonghuashun (HiThink) A-share financial data service providing real-time and historical stock market data, financial statements, indices, sectors and limit-up data for AI agents, quantitative research and application development.",
-      "stars": 5799,
-      "forks": 529,
-      "watchers": 5799,
-      "open_issues": 51,
-      "language": "HTML",
-      "topics": [
-        "a-share",
-        "ai-agent",
-        "china-stock-market",
-        "cli",
-        "duckdb",
-        "financial-data",
-        "mcp",
-        "npm-package",
-        "quantitative-finance",
-        "rest-api"
-      ],
-      "license": "MIT",
-      "archived": false,
-      "fork": false,
-      "created_at": "2026-06-09T02:28:17Z",
-      "updated_at": "2026-12-15T19:45:37Z",
-      "pushed_at": "2026-12-14T12:31:46Z",
-      "matched_queries": [
-        "topic:quantitative-finance archived:false fork:false pushed:>2025-06-15"
-      ],
-      "star_delta_1d": null,
-      "star_delta_7d": 941,
-      "star_delta_30d": null,
-      "category_guess": [
-        "data_engineering",
-        "quant_research",
-        "trading_infra"
-      ],
-      "risk_flags": [
-        "likely_research_tool"
-      ],
-      "risk_level": "低",
-      "hot_score": 83.57,
-      "ranking_reasons": [
-        "7 日涨星 +941",
-        "总 star 数较高",
-        "近 30 天有 push",
-        "匹配分类：data_engineering、quant_research、trading_infra",
-        "包含风险或用途标记：likely_research_tool"
-      ],
-      "rank": 17
-    },
-    {
-      "id": 995029641,
-      "full_name": "ruvnet/ruflo",
-      "owner": "ruvnet",
-      "name": "ruflo",
-      "html_url": "https://github.com/ruvnet/ruflo",
-      "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
-      "stars": 84408,
-      "forks": 9936,
-      "watchers": 84408,
-      "open_issues": 634,
-      "language": "TypeScript",
-      "topics": [
-        "agent-memory",
-        "agent-orchestration",
-        "agentic-ai",
-        "agentic-workflow",
-        "ai-agents",
-        "autonomous-agents",
-        "claude",
-        "claude-code",
-        "codex",
-        "hnsw",
-        "mcp",
-        "mcp-server",
-        "multi-agent",
-        "multi-agent-systems",
-        "plugins",
-        "rvf",
-        "swarm",
-        "swarm-intelligence",
-        "typescript",
-        "vector-search"
-      ],
-      "license": "MIT",
-      "archived": false,
-      "fork": false,
-      "created_at": "2025-06-02T21:24:20Z",
-      "updated_at": "2026-12-15T19:46:03Z",
-      "pushed_at": "2026-12-15T07:44:07Z",
-      "matched_queries": [
-        "\"ai trading\" in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "backtest in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "backtesting in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "backtesting in:name,description,readme language:TypeScript archived:false fork:false pushed:>2025-06-15"
-      ],
-      "star_delta_1d": null,
-      "star_delta_7d": 785,
-      "star_delta_30d": null,
-      "category_guess": [
-        "ai_trading",
-        "backtesting"
-      ],
-      "risk_flags": [
-        "likely_research_tool",
-        "risk_keyword_low"
-      ],
-      "risk_level": "低",
-      "hot_score": 81.82,
-      "ranking_reasons": [
-        "7 日涨星 +785",
-        "总 star 数较高",
-        "近 30 天有 push",
-        "匹配分类：ai_trading、backtesting",
-        "包含风险或用途标记：likely_research_tool、risk_keyword_low"
-      ],
-      "rank": 18
     },
     {
       "id": 1223170290,
@@ -970,10 +861,10 @@
       "name": "open-design",
       "html_url": "https://github.com/nexu-io/open-design",
       "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
-      "stars": 112339,
-      "forks": 12612,
-      "watchers": 112339,
-      "open_issues": 1613,
+      "stars": 112526,
+      "forks": 12631,
+      "watchers": 112526,
+      "open_issues": 1619,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -1001,13 +892,13 @@
       "archived": false,
       "fork": false,
       "created_at": "2026-04-28T04:25:20Z",
-      "updated_at": "2026-12-15T19:48:26Z",
-      "pushed_at": "2026-12-15T18:05:23Z",
+      "updated_at": "2026-12-17T06:29:18Z",
+      "pushed_at": "2026-12-17T05:42:32Z",
       "matched_queries": [
-        "fintech in:name,description,readme archived:false fork:false pushed:>2025-06-15"
+        "fintech in:name,description,readme archived:false fork:false pushed:>2025-06-17"
       ],
-      "star_delta_1d": null,
-      "star_delta_7d": 686,
+      "star_delta_1d": 187,
+      "star_delta_7d": 722,
       "star_delta_30d": null,
       "category_guess": [
         "fintech_product",
@@ -1015,182 +906,67 @@
       ],
       "risk_flags": [],
       "risk_level": "低",
-      "hot_score": 79.57,
+      "hot_score": 106.36,
       "ranking_reasons": [
-        "7 日涨星 +686",
+        "24 小时涨星 +187",
+        "7 日涨星 +722",
         "总 star 数较高",
         "近 30 天有 push",
         "匹配分类：fintech_product、trading_infra"
       ],
-      "rank": 19
+      "rank": 17
     },
     {
-      "id": 552877440,
-      "full_name": "juspay/hyperswitch",
-      "owner": "juspay",
-      "name": "hyperswitch",
-      "html_url": "https://github.com/juspay/hyperswitch",
-      "description": "Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation",
-      "stars": 46906,
-      "forks": 7432,
-      "watchers": 46906,
-      "open_issues": 2432,
-      "language": "Rust",
+      "id": 1336502227,
+      "full_name": "CopilotKit/OpenBot",
+      "owner": "CopilotKit",
+      "name": "OpenBot",
+      "html_url": "https://github.com/CopilotKit/OpenBot",
+      "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+      "stars": 15874,
+      "forks": 2020,
+      "watchers": 15874,
+      "open_issues": 390,
+      "language": "TypeScript",
       "topics": [
-        "adyen",
-        "beginner-friendly",
-        "featured",
-        "finance",
-        "fintech",
-        "hacktoberfest",
-        "high-performance",
-        "open-source",
-        "orchestration",
-        "payment",
-        "payment-gateway",
-        "payment-integration",
-        "payment-processing",
-        "payments",
-        "payments-platform",
-        "restful-api",
-        "rust",
-        "sdk",
-        "stripe",
-        "works-with-react"
+        "ag-ui",
+        "agent-governance",
+        "ai-agents",
+        "browser-automation",
+        "copilotkit",
+        "generative-ui",
+        "mcp"
       ],
-      "license": "Apache-2.0",
+      "license": "MIT",
       "archived": false,
       "fork": false,
-      "created_at": "2022-10-17T11:18:28Z",
-      "updated_at": "2026-12-15T17:25:48Z",
-      "pushed_at": "2026-12-15T19:43:12Z",
+      "created_at": "2026-08-17T00:44:59Z",
+      "updated_at": "2026-12-17T06:22:15Z",
+      "pushed_at": "2026-12-17T06:25:24Z",
       "matched_queries": [
-        "topic:finance archived:false fork:false pushed:>2025-06-15",
-        "topic:fintech archived:false fork:false pushed:>2025-06-15"
+        "fintech in:name,description,readme archived:false fork:false pushed:>2025-06-17"
       ],
-      "star_delta_1d": null,
-      "star_delta_7d": 712,
+      "star_delta_1d": 57,
+      "star_delta_7d": 840,
       "star_delta_30d": null,
       "category_guess": [
-        "fintech_product"
-      ],
-      "risk_flags": [],
-      "risk_level": "低",
-      "hot_score": 76.7,
-      "ranking_reasons": [
-        "7 日涨星 +712",
-        "总 star 数较高",
-        "近 30 天有 push",
-        "匹配分类：fintech_product"
-      ],
-      "rank": 20
-    },
-    {
-      "id": 28699471,
-      "full_name": "lukasz-madon/awesome-remote-job",
-      "owner": "lukasz-madon",
-      "name": "awesome-remote-job",
-      "html_url": "https://github.com/lukasz-madon/awesome-remote-job",
-      "description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
-      "stars": 56082,
-      "forks": 5386,
-      "watchers": 56082,
-      "open_issues": 274,
-      "language": null,
-      "topics": [
-        "awesome",
-        "awesome-list",
-        "list"
-      ],
-      "license": null,
-      "archived": false,
-      "fork": false,
-      "created_at": "2015-01-02T00:31:34Z",
-      "updated_at": "2026-12-15T19:37:51Z",
-      "pushed_at": "2026-09-21T15:00:51Z",
-      "matched_queries": [
-        "fintech in:name,description,readme archived:false fork:false pushed:>2025-06-15"
-      ],
-      "star_delta_1d": null,
-      "star_delta_7d": 848,
-      "star_delta_30d": null,
-      "category_guess": [
-        "fintech_product"
-      ],
-      "risk_flags": [],
-      "risk_level": "低",
-      "hot_score": 74.14,
-      "ranking_reasons": [
-        "7 日涨星 +848",
-        "总 star 数较高",
-        "近 90 天有 push",
-        "匹配分类：fintech_product"
-      ],
-      "rank": 21
-    },
-    {
-      "id": 109343098,
-      "full_name": "serhii-londar/open-source-mac-os-apps",
-      "owner": "serhii-londar",
-      "name": "open-source-mac-os-apps",
-      "html_url": "https://github.com/serhii-londar/open-source-mac-os-apps",
-      "description": "🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps",
-      "stars": 52357,
-      "forks": 3767,
-      "watchers": 52357,
-      "open_issues": 115,
-      "language": "JavaScript",
-      "topics": [
-        "applications",
-        "apps",
-        "awesome",
-        "awesome-list",
-        "c",
-        "c-plus-plus",
-        "hacktoberfest",
-        "javascript",
-        "mac",
-        "macos",
-        "macos-application",
-        "macosx",
-        "objective-c",
-        "open-source",
-        "opensource",
-        "python",
-        "ruby",
-        "swift"
-      ],
-      "license": "CC0-1.0",
-      "archived": false,
-      "fork": false,
-      "created_at": "2017-11-03T02:35:33Z",
-      "updated_at": "2026-12-15T17:55:57Z",
-      "pushed_at": "2026-12-15T10:26:03Z",
-      "matched_queries": [
-        "backtest in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "backtesting in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "backtesting in:name,description,readme language:JavaScript archived:false fork:false pushed:>2025-06-15"
-      ],
-      "star_delta_1d": null,
-      "star_delta_7d": 624,
-      "star_delta_30d": null,
-      "category_guess": [
-        "backtesting"
+        "fintech_product",
+        "trading_bot"
       ],
       "risk_flags": [
-        "likely_research_tool",
-        "risk_keyword_low"
+        "trading_bot"
       ],
-      "risk_level": "低",
-      "hot_score": 71.9,
+      "risk_level": "中",
+      "hot_score": 97.19,
       "ranking_reasons": [
-        "7 日涨星 +624",
+        "24 小时涨星 +57",
+        "7 日涨星 +840",
         "总 star 数较高",
         "近 30 天有 push",
-        "匹配分类：backtesting",
-        "包含风险或用途标记：likely_research_tool、risk_keyword_low"
+        "匹配分类：fintech_product、trading_bot",
+        "包含风险或用途标记：trading_bot"
       ],
-      "rank": 22
+      "rank": 18
     },
     {
       "id": 909213664,
@@ -1199,10 +975,10 @@
       "name": "TradingAgents",
       "html_url": "https://github.com/TauricResearch/TradingAgents",
       "description": "TradingAgents: Towards Agentic Finance Research",
-      "stars": 126414,
-      "forks": 24160,
-      "watchers": 126414,
-      "open_issues": 174,
+      "stars": 126527,
+      "forks": 24153,
+      "watchers": 126527,
+      "open_issues": 175,
       "language": "TypeScript",
       "topics": [
         "agent",
@@ -1216,16 +992,16 @@
       "archived": false,
       "fork": false,
       "created_at": "2024-12-28T03:31:08Z",
-      "updated_at": "2026-12-15T19:27:56Z",
-      "pushed_at": "2026-12-13T20:12:36Z",
+      "updated_at": "2026-12-17T06:25:32Z",
+      "pushed_at": "2026-12-15T21:48:11Z",
       "matched_queries": [
-        "quant in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "quant in:name,description,readme language:TypeScript archived:false fork:false pushed:>2025-06-15",
-        "topic:finance archived:false fork:false pushed:>2025-06-15",
-        "volatility in:name,description,readme archived:false fork:false pushed:>2025-06-15"
+        "quant in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "quant in:name,description,readme language:TypeScript archived:false fork:false pushed:>2025-06-17",
+        "topic:finance archived:false fork:false pushed:>2025-06-17",
+        "volatility in:name,description,readme archived:false fork:false pushed:>2025-06-17"
       ],
-      "star_delta_1d": null,
-      "star_delta_7d": 539,
+      "star_delta_1d": 113,
+      "star_delta_7d": 529,
       "star_delta_30d": null,
       "category_guess": [
         "ai_trading",
@@ -1236,61 +1012,70 @@
         "likely_research_tool"
       ],
       "risk_level": "低",
-      "hot_score": 71.0,
+      "hot_score": 95.58,
       "ranking_reasons": [
-        "7 日涨星 +539",
+        "24 小时涨星 +113",
+        "7 日涨星 +529",
         "总 star 数较高",
         "近 30 天有 push",
         "匹配分类：ai_trading、quant_research、risk_management",
         "包含风险或用途标记：likely_research_tool"
       ],
-      "rank": 23
+      "rank": 19
     },
     {
-      "id": 1011567289,
-      "full_name": "shiyu-coder/Kronos",
-      "owner": "shiyu-coder",
-      "name": "Kronos",
-      "html_url": "https://github.com/shiyu-coder/Kronos",
-      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
-      "stars": 49401,
-      "forks": 8273,
-      "watchers": 49401,
-      "open_issues": 302,
-      "language": "Python",
-      "topics": [],
+      "id": 1360778208,
+      "full_name": "punkpeye/awesome-remote-mcp-servers",
+      "owner": "punkpeye",
+      "name": "awesome-remote-mcp-servers",
+      "html_url": "https://github.com/punkpeye/awesome-remote-mcp-servers",
+      "description": "A collection of remote MCP servers.",
+      "stars": 5951,
+      "forks": 7131,
+      "watchers": 5951,
+      "open_issues": 6027,
+      "language": null,
+      "topics": [
+        "mcp"
+      ],
       "license": "MIT",
       "archived": false,
       "fork": false,
-      "created_at": "2025-07-01T02:54:32Z",
-      "updated_at": "2026-12-15T19:47:34Z",
-      "pushed_at": "2026-04-13T12:38:49Z",
+      "created_at": "2026-09-08T00:43:30Z",
+      "updated_at": "2026-12-17T06:19:30Z",
+      "pushed_at": "2026-12-16T21:59:02Z",
       "matched_queries": [
-        "\"portfolio optimization\" in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "backtest in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "backtesting in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "backtesting in:name,description,readme language:Python archived:false fork:false pushed:>2025-06-15"
+        "\"ai trading\" in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "\"crypto trading\" in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "\"options trading\" in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "\"order book\" in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "\"trading bot\" in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "arbitrage in:name,description,readme archived:false fork:false pushed:>2025-06-17"
       ],
-      "star_delta_1d": null,
-      "star_delta_7d": 768,
+      "star_delta_1d": 134,
+      "star_delta_7d": 604,
       "star_delta_30d": null,
       "category_guess": [
-        "backtesting",
-        "quant_research"
+        "ai_trading",
+        "crypto_trading",
+        "trading_bot",
+        "trading_infra"
       ],
       "risk_flags": [
-        "likely_research_tool",
-        "risk_keyword_low"
+        "crypto_related",
+        "trading_bot"
       ],
-      "risk_level": "低",
-      "hot_score": 69.7,
+      "risk_level": "中",
+      "hot_score": 95.37,
       "ranking_reasons": [
-        "7 日涨星 +768",
+        "24 小时涨星 +134",
+        "7 日涨星 +604",
         "总 star 数较高",
-        "匹配分类：backtesting、quant_research",
-        "包含风险或用途标记：likely_research_tool、risk_keyword_low"
+        "近 30 天有 push",
+        "匹配分类：ai_trading、crypto_trading、trading_bot",
+        "包含风险或用途标记：crypto_related、trading_bot"
       ],
-      "rank": 24
+      "rank": 20
     },
     {
       "id": 1427126014,
@@ -1299,9 +1084,9 @@
       "name": "day-trader-skill",
       "html_url": "https://github.com/Jakeschincariol/day-trader-skill",
       "description": "11 Claude skills for day trading: scan thousands of charts, track breaking news, time every entry and exit, and replay every outcome before you risk a dollar.",
-      "stars": 12197,
-      "forks": 2957,
-      "watchers": 12197,
+      "stars": 12329,
+      "forks": 2979,
+      "watchers": 12329,
       "open_issues": 90,
       "language": "Python",
       "topics": [
@@ -1315,14 +1100,14 @@
       "archived": false,
       "fork": false,
       "created_at": "2026-10-20T14:17:54Z",
-      "updated_at": "2026-12-15T19:33:59Z",
+      "updated_at": "2026-12-17T06:09:04Z",
       "pushed_at": "2026-10-20T14:18:00Z",
       "matched_queries": [
-        "topic:backtesting archived:false fork:false pushed:>2025-06-15",
-        "topic:stock-market archived:false fork:false pushed:>2025-06-15"
+        "topic:backtesting archived:false fork:false pushed:>2025-06-17",
+        "topic:stock-market archived:false fork:false pushed:>2025-06-17"
       ],
-      "star_delta_1d": null,
-      "star_delta_7d": 681,
+      "star_delta_1d": 132,
+      "star_delta_7d": 694,
       "star_delta_30d": null,
       "category_guess": [
         "backtesting",
@@ -1333,159 +1118,130 @@
         "risk_keyword_low"
       ],
       "risk_level": "低",
-      "hot_score": 69.4,
+      "hot_score": 94.9,
       "ranking_reasons": [
-        "7 日涨星 +681",
+        "24 小时涨星 +132",
+        "7 日涨星 +694",
         "总 star 数较高",
         "近 90 天有 push",
         "匹配分类：backtesting、risk_management",
         "包含风险或用途标记：likely_research_tool、risk_keyword_low"
       ],
-      "rank": 25
+      "rank": 21
     },
     {
-      "id": 1477035918,
-      "full_name": "sfumato-ai/tela",
-      "owner": "sfumato-ai",
-      "name": "tela",
-      "html_url": "https://github.com/sfumato-ai/tela",
-      "description": "Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 3 GB VRAM streaming, native 4–16 MP stills, FL2VA & decoder-free pi-H3 1.5",
-      "stars": 2115,
-      "forks": 243,
-      "watchers": 2115,
-      "open_issues": 32,
-      "language": "C++",
-      "topics": [],
-      "license": "Other",
+      "id": 32484381,
+      "full_name": "ripienaar/free-for-dev",
+      "owner": "ripienaar",
+      "name": "free-for-dev",
+      "html_url": "https://github.com/ripienaar/free-for-dev",
+      "description": "A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev",
+      "stars": 145753,
+      "forks": 15847,
+      "watchers": 145753,
+      "open_issues": 13,
+      "language": "HTML",
+      "topics": [
+        "awesome-list",
+        "free-for-developers"
+      ],
+      "license": null,
       "archived": false,
       "fork": false,
-      "created_at": "2026-11-29T20:33:26Z",
-      "updated_at": "2026-12-15T18:10:45Z",
-      "pushed_at": "2026-12-15T17:19:09Z",
+      "created_at": "2015-03-18T21:06:26Z",
+      "updated_at": "2026-12-17T06:20:40Z",
+      "pushed_at": "2026-12-16T13:24:09Z",
       "matched_queries": [
-        "quant in:name,description,readme language:C++ archived:false fork:false pushed:>2025-06-15"
+        "fintech in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "quant in:name,description,readme archived:false fork:false pushed:>2025-06-17"
       ],
-      "star_delta_1d": null,
-      "star_delta_7d": 655,
+      "star_delta_1d": 139,
+      "star_delta_7d": 502,
       "star_delta_30d": null,
       "category_guess": [
+        "fintech_product",
         "quant_research"
       ],
       "risk_flags": [],
       "risk_level": "低",
-      "hot_score": 68.92,
+      "hot_score": 94.24,
       "ranking_reasons": [
-        "7 日涨星 +655",
+        "24 小时涨星 +139",
+        "7 日涨星 +502",
         "总 star 数较高",
         "近 30 天有 push",
-        "匹配分类：quant_research"
+        "匹配分类：fintech_product、quant_research"
       ],
-      "rank": 26
+      "rank": 22
     },
     {
-      "id": 1079356098,
-      "full_name": "tradermonty/claude-trading-skills",
-      "owner": "tradermonty",
-      "name": "claude-trading-skills",
-      "html_url": "https://github.com/tradermonty/claude-trading-skills",
-      "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
-      "stars": 10991,
-      "forks": 1605,
-      "watchers": 10991,
-      "open_issues": 50,
-      "language": "Python",
-      "topics": [],
+      "id": 995029641,
+      "full_name": "ruvnet/ruflo",
+      "owner": "ruvnet",
+      "name": "ruflo",
+      "html_url": "https://github.com/ruvnet/ruflo",
+      "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+      "stars": 84533,
+      "forks": 9946,
+      "watchers": 84533,
+      "open_issues": 643,
+      "language": "TypeScript",
+      "topics": [
+        "agent-memory",
+        "agent-orchestration",
+        "agentic-ai",
+        "agentic-workflow",
+        "ai-agents",
+        "autonomous-agents",
+        "claude",
+        "claude-code",
+        "codex",
+        "hnsw",
+        "mcp",
+        "mcp-server",
+        "multi-agent",
+        "multi-agent-systems",
+        "plugins",
+        "rvf",
+        "swarm",
+        "swarm-intelligence",
+        "typescript",
+        "vector-search"
+      ],
       "license": "MIT",
       "archived": false,
       "fork": false,
-      "created_at": "2025-10-19T16:37:29Z",
-      "updated_at": "2026-12-15T19:25:22Z",
-      "pushed_at": "2026-12-15T19:19:27Z",
+      "created_at": "2025-06-02T21:24:20Z",
+      "updated_at": "2026-12-17T06:22:19Z",
+      "pushed_at": "2026-12-16T07:25:16Z",
       "matched_queries": [
-        "\"options trading\" in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "arbitrage in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "backtest in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "backtesting in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "backtesting in:name,description,readme language:Python archived:false fork:false pushed:>2025-06-15",
-        "quant in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "quant in:name,description,readme language:Python archived:false fork:false pushed:>2025-06-15",
-        "volatility in:name,description,readme archived:false fork:false pushed:>2025-06-15"
+        "\"ai trading\" in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "backtest in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "backtesting in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "backtesting in:name,description,readme language:TypeScript archived:false fork:false pushed:>2025-06-17"
       ],
-      "star_delta_1d": null,
-      "star_delta_7d": 639,
+      "star_delta_1d": 125,
+      "star_delta_7d": 530,
       "star_delta_30d": null,
       "category_guess": [
-        "backtesting",
-        "quant_research",
-        "risk_management"
+        "ai_trading",
+        "backtesting"
       ],
       "risk_flags": [
         "likely_research_tool",
         "risk_keyword_low"
       ],
       "risk_level": "低",
-      "hot_score": 68.56,
+      "hot_score": 94.02,
       "ranking_reasons": [
-        "7 日涨星 +639",
+        "24 小时涨星 +125",
+        "7 日涨星 +530",
         "总 star 数较高",
         "近 30 天有 push",
-        "匹配分类：backtesting、quant_research、risk_management",
+        "匹配分类：ai_trading、backtesting",
         "包含风险或用途标记：likely_research_tool、risk_keyword_low"
       ],
-      "rank": 27
-    },
-    {
-      "id": 1360778208,
-      "full_name": "punkpeye/awesome-remote-mcp-servers",
-      "owner": "punkpeye",
-      "name": "awesome-remote-mcp-servers",
-      "html_url": "https://github.com/punkpeye/awesome-remote-mcp-servers",
-      "description": "A collection of remote MCP servers.",
-      "stars": 5817,
-      "forks": 6973,
-      "watchers": 5817,
-      "open_issues": 5820,
-      "language": null,
-      "topics": [
-        "mcp"
-      ],
-      "license": "MIT",
-      "archived": false,
-      "fork": false,
-      "created_at": "2026-09-08T00:43:30Z",
-      "updated_at": "2026-12-15T19:46:12Z",
-      "pushed_at": "2026-12-14T13:10:13Z",
-      "matched_queries": [
-        "\"ai trading\" in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "\"crypto trading\" in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "\"options trading\" in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "\"order book\" in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "\"trading bot\" in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "arbitrage in:name,description,readme archived:false fork:false pushed:>2025-06-15"
-      ],
-      "star_delta_1d": null,
-      "star_delta_7d": 555,
-      "star_delta_30d": null,
-      "category_guess": [
-        "ai_trading",
-        "crypto_trading",
-        "trading_bot",
-        "trading_infra"
-      ],
-      "risk_flags": [
-        "crypto_related",
-        "trading_bot"
-      ],
-      "risk_level": "中",
-      "hot_score": 67.77,
-      "ranking_reasons": [
-        "7 日涨星 +555",
-        "总 star 数较高",
-        "近 30 天有 push",
-        "匹配分类：ai_trading、crypto_trading、trading_bot",
-        "包含风险或用途标记：crypto_related、trading_bot"
-      ],
-      "rank": 28
+      "rank": 23
     },
     {
       "id": 63539055,
@@ -1494,10 +1250,10 @@
       "name": "awesome-mac",
       "html_url": "https://github.com/jaywcjlove/awesome-mac",
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
-      "stars": 121037,
-      "forks": 11359,
-      "watchers": 121037,
-      "open_issues": 3042,
+      "stars": 121130,
+      "forks": 11421,
+      "watchers": 121130,
+      "open_issues": 3116,
       "language": "Swift",
       "topics": [
         "app",
@@ -1525,177 +1281,68 @@
       "archived": false,
       "fork": false,
       "created_at": "2016-07-17T15:33:47Z",
-      "updated_at": "2026-12-15T19:13:41Z",
-      "pushed_at": "2026-12-15T12:52:45Z",
+      "updated_at": "2026-12-17T06:11:12Z",
+      "pushed_at": "2026-12-17T04:19:17Z",
       "matched_queries": [
-        "\"order book\" in:name,description,readme archived:false fork:false pushed:>2025-06-15"
+        "\"order book\" in:name,description,readme archived:false fork:false pushed:>2025-06-17"
       ],
-      "star_delta_1d": null,
-      "star_delta_7d": 482,
+      "star_delta_1d": 93,
+      "star_delta_7d": 534,
       "star_delta_30d": null,
       "category_guess": [
         "trading_infra"
       ],
       "risk_flags": [],
       "risk_level": "低",
-      "hot_score": 67.59,
+      "hot_score": 93.47,
       "ranking_reasons": [
-        "7 日涨星 +482",
+        "24 小时涨星 +93",
+        "7 日涨星 +534",
         "总 star 数较高",
         "近 30 天有 push",
         "匹配分类：trading_infra"
       ],
-      "rank": 29
+      "rank": 24
     },
     {
-      "id": 1452175380,
-      "full_name": "simplexai-labs/linger",
-      "owner": "simplexai-labs",
-      "name": "linger",
-      "html_url": "https://github.com/simplexai-labs/linger",
-      "description": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.",
-      "stars": 7005,
-      "forks": 624,
-      "watchers": 7005,
-      "open_issues": 260,
-      "language": "TypeScript",
-      "topics": [
-        "agent-teams",
-        "ai-agent",
-        "desktop-app",
-        "local-ai",
-        "local-llm",
-        "mcp",
-        "memory",
-        "open-source",
-        "personal-agent",
-        "polystrata",
-        "proactive-agent",
-        "proactive-ai",
-        "self-hosted",
-        "voice-assistant"
-      ],
+      "id": 1477035918,
+      "full_name": "sfumato-ai/tela",
+      "owner": "sfumato-ai",
+      "name": "tela",
+      "html_url": "https://github.com/sfumato-ai/tela",
+      "description": "Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 3 GB VRAM streaming, native 4–16 MP stills, FL2VA & decoder-free pi-H3 1.5",
+      "stars": 2272,
+      "forks": 257,
+      "watchers": 2272,
+      "open_issues": 41,
+      "language": "C++",
+      "topics": [],
       "license": "Other",
       "archived": false,
       "fork": false,
-      "created_at": "2026-11-10T03:50:38Z",
-      "updated_at": "2026-12-15T19:45:26Z",
-      "pushed_at": "2026-12-15T19:50:09Z",
+      "created_at": "2026-11-29T20:33:26Z",
+      "updated_at": "2026-12-17T06:18:05Z",
+      "pushed_at": "2026-12-16T14:31:20Z",
       "matched_queries": [
-        "quant in:name,description,readme language:TypeScript archived:false fork:false pushed:>2025-06-15"
+        "quant in:name,description,readme language:C++ archived:false fork:false pushed:>2025-06-17"
       ],
-      "star_delta_1d": null,
-      "star_delta_7d": 557,
+      "star_delta_1d": 157,
+      "star_delta_7d": 623,
       "star_delta_30d": null,
       "category_guess": [
-        "ai_trading",
         "quant_research"
       ],
       "risk_flags": [],
       "risk_level": "低",
-      "hot_score": 67.18,
+      "hot_score": 92.44,
       "ranking_reasons": [
-        "7 日涨星 +557",
+        "24 小时涨星 +157",
+        "7 日涨星 +623",
         "总 star 数较高",
         "近 30 天有 push",
-        "匹配分类：ai_trading、quant_research"
+        "匹配分类：quant_research"
       ],
-      "rank": 30
-    },
-    {
-      "id": 32484381,
-      "full_name": "ripienaar/free-for-dev",
-      "owner": "ripienaar",
-      "name": "free-for-dev",
-      "html_url": "https://github.com/ripienaar/free-for-dev",
-      "description": "A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev",
-      "stars": 145614,
-      "forks": 15822,
-      "watchers": 145614,
-      "open_issues": 21,
-      "language": "HTML",
-      "topics": [
-        "awesome-list",
-        "free-for-developers"
-      ],
-      "license": null,
-      "archived": false,
-      "fork": false,
-      "created_at": "2015-03-18T21:06:26Z",
-      "updated_at": "2026-12-15T19:46:03Z",
-      "pushed_at": "2026-12-14T09:32:41Z",
-      "matched_queries": [
-        "fintech in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "quant in:name,description,readme archived:false fork:false pushed:>2025-06-15"
-      ],
-      "star_delta_1d": null,
-      "star_delta_7d": 437,
-      "star_delta_30d": null,
-      "category_guess": [
-        "fintech_product",
-        "quant_research"
-      ],
-      "risk_flags": [],
-      "risk_level": "低",
-      "hot_score": 65.91,
-      "ranking_reasons": [
-        "7 日涨星 +437",
-        "总 star 数较高",
-        "近 30 天有 push",
-        "匹配分类：fintech_product、quant_research"
-      ],
-      "rank": 31
-    },
-    {
-      "id": 1131513930,
-      "full_name": "ZhuLinsen/daily_stock_analysis",
-      "owner": "ZhuLinsen",
-      "name": "daily_stock_analysis",
-      "html_url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-      "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
-      "stars": 77376,
-      "forks": 60040,
-      "watchers": 77376,
-      "open_issues": 47,
-      "language": "Python",
-      "topics": [
-        "a-stock",
-        "ai-agent",
-        "aigc",
-        "llm",
-        "quant",
-        "quantitative-finance",
-        "quantitative-trading"
-      ],
-      "license": "MIT",
-      "archived": false,
-      "fork": false,
-      "created_at": "2026-01-10T06:43:20Z",
-      "updated_at": "2026-12-15T16:52:55Z",
-      "pushed_at": "2026-12-13T15:44:59Z",
-      "matched_queries": [
-        "topic:quant archived:false fork:false pushed:>2025-06-15",
-        "topic:quantitative-finance archived:false fork:false pushed:>2025-06-15"
-      ],
-      "star_delta_1d": null,
-      "star_delta_7d": 366,
-      "star_delta_30d": null,
-      "category_guess": [
-        "ai_trading",
-        "data_engineering",
-        "quant_research",
-        "trading_infra"
-      ],
-      "risk_flags": [],
-      "risk_level": "低",
-      "hot_score": 62.41,
-      "ranking_reasons": [
-        "7 日涨星 +366",
-        "总 star 数较高",
-        "近 30 天有 push",
-        "匹配分类：ai_trading、data_engineering、quant_research"
-      ],
-      "rank": 32
+      "rank": 25
     },
     {
       "id": 1388867993,
@@ -1704,9 +1351,9 @@
       "name": "logo-design-skill",
       "html_url": "https://github.com/kaankiziltug/logo-design-skill",
       "description": "A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, testing tools and a 1,400+ logo reference library.",
-      "stars": 9378,
-      "forks": 711,
-      "watchers": 9378,
+      "stars": 9489,
+      "forks": 723,
+      "watchers": 9489,
       "open_issues": 5,
       "language": "HTML",
       "topics": [
@@ -1723,27 +1370,72 @@
       "archived": false,
       "fork": false,
       "created_at": "2026-09-26T08:23:34Z",
-      "updated_at": "2026-12-15T19:50:57Z",
+      "updated_at": "2026-12-17T06:23:51Z",
       "pushed_at": "2026-12-07T13:44:54Z",
       "matched_queries": [
-        "fintech in:name,description,readme archived:false fork:false pushed:>2025-06-15"
+        "fintech in:name,description,readme archived:false fork:false pushed:>2025-06-17"
       ],
-      "star_delta_1d": null,
-      "star_delta_7d": 441,
+      "star_delta_1d": 111,
+      "star_delta_7d": 447,
       "star_delta_30d": null,
       "category_guess": [
         "fintech_product"
       ],
       "risk_flags": [],
       "risk_level": "低",
-      "hot_score": 60.6,
+      "hot_score": 85.76,
       "ranking_reasons": [
-        "7 日涨星 +441",
+        "24 小时涨星 +111",
+        "7 日涨星 +447",
         "总 star 数较高",
         "近 30 天有 push",
         "匹配分类：fintech_product"
       ],
-      "rank": 33
+      "rank": 26
+    },
+    {
+      "id": 28699471,
+      "full_name": "lukasz-madon/awesome-remote-job",
+      "owner": "lukasz-madon",
+      "name": "awesome-remote-job",
+      "html_url": "https://github.com/lukasz-madon/awesome-remote-job",
+      "description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+      "stars": 56142,
+      "forks": 5373,
+      "watchers": 56142,
+      "open_issues": 277,
+      "language": null,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "list"
+      ],
+      "license": null,
+      "archived": false,
+      "fork": false,
+      "created_at": "2015-01-02T00:31:34Z",
+      "updated_at": "2026-12-17T06:18:41Z",
+      "pushed_at": "2026-09-21T15:00:51Z",
+      "matched_queries": [
+        "fintech in:name,description,readme archived:false fork:false pushed:>2025-06-17"
+      ],
+      "star_delta_1d": 60,
+      "star_delta_7d": 769,
+      "star_delta_30d": null,
+      "category_guess": [
+        "fintech_product"
+      ],
+      "risk_flags": [],
+      "risk_level": "低",
+      "hot_score": 85.03,
+      "ranking_reasons": [
+        "24 小时涨星 +60",
+        "7 日涨星 +769",
+        "总 star 数较高",
+        "近 90 天有 push",
+        "匹配分类：fintech_product"
+      ],
+      "rank": 27
     },
     {
       "id": 969302809,
@@ -1752,10 +1444,10 @@
       "name": "awesome-claude-code",
       "html_url": "https://github.com/hesreallyhim/awesome-claude-code",
       "description": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins",
-      "stars": 60088,
-      "forks": 5092,
-      "watchers": 60088,
-      "open_issues": 1611,
+      "stars": 60180,
+      "forks": 5096,
+      "watchers": 60180,
+      "open_issues": 1645,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -1782,14 +1474,14 @@
       "archived": false,
       "fork": false,
       "created_at": "2025-04-19T20:55:59Z",
-      "updated_at": "2026-12-15T19:33:16Z",
-      "pushed_at": "2026-12-15T18:09:24Z",
+      "updated_at": "2026-12-17T06:23:55Z",
+      "pushed_at": "2026-12-17T06:10:03Z",
       "matched_queries": [
-        "quant in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "quant in:name,description,readme language:Python archived:false fork:false pushed:>2025-06-15"
+        "quant in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "quant in:name,description,readme language:Python archived:false fork:false pushed:>2025-06-17"
       ],
-      "star_delta_1d": null,
-      "star_delta_7d": 380,
+      "star_delta_1d": 92,
+      "star_delta_7d": 405,
       "star_delta_30d": null,
       "category_guess": [
         "ai_trading",
@@ -1797,14 +1489,67 @@
       ],
       "risk_flags": [],
       "risk_level": "低",
-      "hot_score": 60.3,
+      "hot_score": 84.56,
       "ranking_reasons": [
-        "7 日涨星 +380",
+        "24 小时涨星 +92",
+        "7 日涨星 +405",
         "总 star 数较高",
         "近 30 天有 push",
         "匹配分类：ai_trading、quant_research"
       ],
-      "rank": 34
+      "rank": 28
+    },
+    {
+      "id": 1131513930,
+      "full_name": "ZhuLinsen/daily_stock_analysis",
+      "owner": "ZhuLinsen",
+      "name": "daily_stock_analysis",
+      "html_url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "stars": 77455,
+      "forks": 60069,
+      "watchers": 77455,
+      "open_issues": 49,
+      "language": "Python",
+      "topics": [
+        "a-stock",
+        "ai-agent",
+        "aigc",
+        "llm",
+        "quant",
+        "quantitative-finance",
+        "quantitative-trading"
+      ],
+      "license": "MIT",
+      "archived": false,
+      "fork": false,
+      "created_at": "2026-01-10T06:43:20Z",
+      "updated_at": "2026-12-17T06:24:06Z",
+      "pushed_at": "2026-12-17T00:59:25Z",
+      "matched_queries": [
+        "topic:quant archived:false fork:false pushed:>2025-06-17",
+        "topic:quantitative-finance archived:false fork:false pushed:>2025-06-17"
+      ],
+      "star_delta_1d": 79,
+      "star_delta_7d": 352,
+      "star_delta_30d": null,
+      "category_guess": [
+        "ai_trading",
+        "data_engineering",
+        "quant_research",
+        "trading_infra"
+      ],
+      "risk_flags": [],
+      "risk_level": "低",
+      "hot_score": 81.66,
+      "ranking_reasons": [
+        "24 小时涨星 +79",
+        "7 日涨星 +352",
+        "总 star 数较高",
+        "近 30 天有 push",
+        "匹配分类：ai_trading、data_engineering、quant_research"
+      ],
+      "rank": 29
     },
     {
       "id": 1129940957,
@@ -1813,10 +1558,10 @@
       "name": "headroom",
       "html_url": "https://github.com/headroomlabs-ai/headroom",
       "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
-      "stars": 82119,
-      "forks": 6507,
-      "watchers": 82119,
-      "open_issues": 347,
+      "stars": 82194,
+      "forks": 6517,
+      "watchers": 82194,
+      "open_issues": 373,
       "language": "Python",
       "topics": [
         "agent",
@@ -1844,13 +1589,13 @@
       "archived": false,
       "fork": false,
       "created_at": "2026-01-07T19:58:51Z",
-      "updated_at": "2026-12-15T19:40:00Z",
-      "pushed_at": "2026-12-15T18:05:41Z",
+      "updated_at": "2026-12-17T06:29:17Z",
+      "pushed_at": "2026-12-17T01:58:58Z",
       "matched_queries": [
-        "volatility in:name,description,readme archived:false fork:false pushed:>2025-06-15"
+        "volatility in:name,description,readme archived:false fork:false pushed:>2025-06-17"
       ],
-      "star_delta_1d": null,
-      "star_delta_7d": 338,
+      "star_delta_1d": 75,
+      "star_delta_7d": 370,
       "star_delta_30d": null,
       "category_guess": [
         "ai_trading",
@@ -1858,14 +1603,67 @@
       ],
       "risk_flags": [],
       "risk_level": "低",
-      "hot_score": 59.41,
+      "hot_score": 79.73,
       "ranking_reasons": [
-        "7 日涨星 +338",
+        "24 小时涨星 +75",
+        "7 日涨星 +370",
         "总 star 数较高",
         "近 30 天有 push",
         "匹配分类：ai_trading、risk_management"
       ],
-      "rank": 35
+      "rank": 30
+    },
+    {
+      "id": 1488329923,
+      "full_name": "RitOnchain/awesome-claude-trading",
+      "owner": "RitOnchain",
+      "name": "awesome-claude-trading",
+      "html_url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "description": "Curated list of awesome Claude trading resources.",
+      "stars": 4680,
+      "forks": 697,
+      "watchers": 4680,
+      "open_issues": 23,
+      "language": "Python",
+      "topics": [
+        "algorithmic-trading",
+        "claude"
+      ],
+      "license": "Other",
+      "archived": false,
+      "fork": false,
+      "created_at": "2026-12-08T10:52:45Z",
+      "updated_at": "2026-12-17T03:55:42Z",
+      "pushed_at": "2026-12-09T10:21:23Z",
+      "matched_queries": [
+        "\"ai trading\" in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "backtesting in:name,description,readme language:Python archived:false fork:false pushed:>2025-06-17",
+        "quant in:name,description,readme language:Python archived:false fork:false pushed:>2025-06-17",
+        "topic:algorithmic-trading archived:false fork:false pushed:>2025-06-17"
+      ],
+      "star_delta_1d": 57,
+      "star_delta_7d": 544,
+      "star_delta_30d": null,
+      "category_guess": [
+        "ai_trading",
+        "backtesting",
+        "quant_research"
+      ],
+      "risk_flags": [
+        "likely_research_tool",
+        "risk_keyword_low"
+      ],
+      "risk_level": "低",
+      "hot_score": 79.5,
+      "ranking_reasons": [
+        "24 小时涨星 +57",
+        "7 日涨星 +544",
+        "总 star 数较高",
+        "近 30 天有 push",
+        "匹配分类：ai_trading、backtesting、quant_research",
+        "包含风险或用途标记：likely_research_tool、risk_keyword_low"
+      ],
+      "rank": 31
     },
     {
       "id": 1134426800,
@@ -1873,11 +1671,11 @@
       "owner": "sickn33",
       "name": "agentic-awesome-skills",
       "html_url": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "stars": 51556,
-      "forks": 7512,
-      "watchers": 51556,
-      "open_issues": 22,
+      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "stars": 51630,
+      "forks": 7528,
+      "watchers": 51630,
+      "open_issues": 21,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -1905,15 +1703,15 @@
       "archived": false,
       "fork": false,
       "created_at": "2026-01-14T17:48:09Z",
-      "updated_at": "2026-12-15T19:20:02Z",
-      "pushed_at": "2026-12-15T18:22:06Z",
+      "updated_at": "2026-12-17T06:20:49Z",
+      "pushed_at": "2026-12-17T01:01:10Z",
       "matched_queries": [
-        "backtest in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "backtesting in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "backtesting in:name,description,readme language:Python archived:false fork:false pushed:>2025-06-15"
+        "backtest in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "backtesting in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "backtesting in:name,description,readme language:Python archived:false fork:false pushed:>2025-06-17"
       ],
-      "star_delta_1d": null,
-      "star_delta_7d": 346,
+      "star_delta_1d": 74,
+      "star_delta_7d": 341,
       "star_delta_30d": null,
       "category_guess": [
         "backtesting"
@@ -1923,15 +1721,288 @@
         "risk_keyword_low"
       ],
       "risk_level": "低",
-      "hot_score": 59.02,
+      "hot_score": 77.23,
       "ranking_reasons": [
-        "7 日涨星 +346",
+        "24 小时涨星 +74",
+        "7 日涨星 +341",
         "总 star 数较高",
         "近 30 天有 push",
         "匹配分类：backtesting",
         "包含风险或用途标记：likely_research_tool、risk_keyword_low"
       ],
+      "rank": 32
+    },
+    {
+      "id": 1407997858,
+      "full_name": "mw00/project-maya",
+      "owner": "mw00",
+      "name": "project-maya",
+      "html_url": "https://github.com/mw00/project-maya",
+      "description": "Run GLM-5.3 (744B), DeepSeek-V4.1-Flash-1214 (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.",
+      "stars": 4141,
+      "forks": 618,
+      "watchers": 4141,
+      "open_issues": 357,
+      "language": "C++",
+      "topics": [
+        "anthropic-api",
+        "cuda",
+        "deepseek",
+        "gguf",
+        "glm",
+        "hy4-flash",
+        "inkling",
+        "ling",
+        "llm",
+        "llm-inference",
+        "local-llm",
+        "minimax",
+        "mixture-of-experts",
+        "moe",
+        "openai-api",
+        "quantization",
+        "rocm",
+        "self-hosted",
+        "strix-halo",
+        "windows"
+      ],
+      "license": "MIT",
+      "archived": false,
+      "fork": false,
+      "created_at": "2026-10-06T22:55:13Z",
+      "updated_at": "2026-12-17T06:29:52Z",
+      "pushed_at": "2026-12-17T03:19:22Z",
+      "matched_queries": [
+        "quant in:name,description,readme language:C++ archived:false fork:false pushed:>2025-06-17"
+      ],
+      "star_delta_1d": 93,
+      "star_delta_7d": 297,
+      "star_delta_30d": null,
+      "category_guess": [
+        "ai_trading",
+        "quant_research"
+      ],
+      "risk_flags": [],
+      "risk_level": "低",
+      "hot_score": 75.78,
+      "ranking_reasons": [
+        "24 小时涨星 +93",
+        "7 日涨星 +297",
+        "总 star 数较高",
+        "近 30 天有 push",
+        "匹配分类：ai_trading、quant_research"
+      ],
+      "rank": 33
+    },
+    {
+      "id": 896335270,
+      "full_name": "punkpeye/awesome-mcp-servers",
+      "owner": "punkpeye",
+      "name": "awesome-mcp-servers",
+      "html_url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "description": "A collection of MCP servers.",
+      "stars": 99286,
+      "forks": 22929,
+      "watchers": 99286,
+      "open_issues": 7670,
+      "language": null,
+      "topics": [
+        "ai",
+        "mcp"
+      ],
+      "license": "MIT",
+      "archived": false,
+      "fork": false,
+      "created_at": "2024-11-30T04:49:10Z",
+      "updated_at": "2026-12-17T06:28:23Z",
+      "pushed_at": "2026-12-16T21:59:06Z",
+      "matched_queries": [
+        "fintech in:name,description,readme archived:false fork:false pushed:>2025-06-17"
+      ],
+      "star_delta_1d": 72,
+      "star_delta_7d": 274,
+      "star_delta_30d": null,
+      "category_guess": [
+        "fintech_product"
+      ],
+      "risk_flags": [],
+      "risk_level": "低",
+      "hot_score": 75.37,
+      "ranking_reasons": [
+        "24 小时涨星 +72",
+        "7 日涨星 +274",
+        "总 star 数较高",
+        "近 30 天有 push",
+        "匹配分类：fintech_product"
+      ],
+      "rank": 34
+    },
+    {
+      "id": 109343098,
+      "full_name": "serhii-londar/open-source-mac-os-apps",
+      "owner": "serhii-londar",
+      "name": "open-source-mac-os-apps",
+      "html_url": "https://github.com/serhii-londar/open-source-mac-os-apps",
+      "description": "🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps",
+      "stars": 52380,
+      "forks": 3796,
+      "watchers": 52380,
+      "open_issues": 117,
+      "language": "JavaScript",
+      "topics": [
+        "applications",
+        "apps",
+        "awesome",
+        "awesome-list",
+        "c",
+        "c-plus-plus",
+        "hacktoberfest",
+        "javascript",
+        "mac",
+        "macos",
+        "macos-application",
+        "macosx",
+        "objective-c",
+        "open-source",
+        "opensource",
+        "python",
+        "ruby",
+        "swift"
+      ],
+      "license": "CC0-1.0",
+      "archived": false,
+      "fork": false,
+      "created_at": "2017-11-03T02:35:33Z",
+      "updated_at": "2026-12-17T05:27:57Z",
+      "pushed_at": "2026-12-17T06:20:33Z",
+      "matched_queries": [
+        "backtest in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "backtesting in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "backtesting in:name,description,readme language:JavaScript archived:false fork:false pushed:>2025-06-17"
+      ],
+      "star_delta_1d": 23,
+      "star_delta_7d": 548,
+      "star_delta_30d": null,
+      "category_guess": [
+        "backtesting"
+      ],
+      "risk_flags": [
+        "likely_research_tool",
+        "risk_keyword_low"
+      ],
+      "risk_level": "低",
+      "hot_score": 73.9,
+      "ranking_reasons": [
+        "24 小时涨星 +23",
+        "7 日涨星 +548",
+        "总 star 数较高",
+        "近 30 天有 push",
+        "匹配分类：backtesting",
+        "包含风险或用途标记：likely_research_tool、risk_keyword_low"
+      ],
+      "rank": 35
+    },
+    {
+      "id": 21938243,
+      "full_name": "rust-unofficial/awesome-rust",
+      "owner": "rust-unofficial",
+      "name": "awesome-rust",
+      "html_url": "https://github.com/rust-unofficial/awesome-rust",
+      "description": "A curated list of Rust code and resources.",
+      "stars": 61546,
+      "forks": 3959,
+      "watchers": 61546,
+      "open_issues": 23,
+      "language": "Rust",
+      "topics": [
+        "awesome",
+        "rust"
+      ],
+      "license": "CC0-1.0",
+      "archived": false,
+      "fork": false,
+      "created_at": "2014-07-17T10:45:10Z",
+      "updated_at": "2026-12-17T05:30:48Z",
+      "pushed_at": "2026-12-15T09:06:23Z",
+      "matched_queries": [
+        "\"ai trading\" in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "\"algorithmic trading\" in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "\"crypto trading\" in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "\"quantitative finance\" in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "\"risk model\" in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "backtest in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "backtesting in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "backtesting in:name,description,readme language:Rust archived:false fork:false pushed:>2025-06-17",
+        "quant in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "quant in:name,description,readme language:Rust archived:false fork:false pushed:>2025-06-17",
+        "volatility in:name,description,readme archived:false fork:false pushed:>2025-06-17"
+      ],
+      "star_delta_1d": 76,
+      "star_delta_7d": 277,
+      "star_delta_30d": null,
+      "category_guess": [
+        "ai_trading",
+        "backtesting",
+        "crypto_trading",
+        "quant_research",
+        "risk_management"
+      ],
+      "risk_flags": [
+        "crypto_related",
+        "likely_research_tool",
+        "risk_keyword_low"
+      ],
+      "risk_level": "中",
+      "hot_score": 73.78,
+      "ranking_reasons": [
+        "24 小时涨星 +76",
+        "7 日涨星 +277",
+        "总 star 数较高",
+        "近 30 天有 push",
+        "匹配分类：ai_trading、backtesting、crypto_trading",
+        "包含风险或用途标记：crypto_related、likely_research_tool、risk_keyword_low"
+      ],
       "rank": 36
+    },
+    {
+      "id": 1202057891,
+      "full_name": "garrytan/gbrain",
+      "owner": "garrytan",
+      "name": "gbrain",
+      "html_url": "https://github.com/garrytan/gbrain",
+      "description": "Garry's Opinionated OpenClaw/Hermes Agent Brain",
+      "stars": 34450,
+      "forks": 5136,
+      "watchers": 34450,
+      "open_issues": 660,
+      "language": "TypeScript",
+      "topics": [],
+      "license": "MIT",
+      "archived": false,
+      "fork": false,
+      "created_at": "2026-04-05T14:40:56Z",
+      "updated_at": "2026-12-17T06:25:47Z",
+      "pushed_at": "2026-12-17T06:28:17Z",
+      "matched_queries": [
+        "fintech in:name,description,readme archived:false fork:false pushed:>2025-06-17"
+      ],
+      "star_delta_1d": 57,
+      "star_delta_7d": 290,
+      "star_delta_30d": null,
+      "category_guess": [
+        "fintech_product"
+      ],
+      "risk_flags": [],
+      "risk_level": "低",
+      "hot_score": 70.35,
+      "ranking_reasons": [
+        "24 小时涨星 +57",
+        "7 日涨星 +290",
+        "总 star 数较高",
+        "近 30 天有 push",
+        "匹配分类：fintech_product"
+      ],
+      "rank": 37
     },
     {
       "id": 1333175049,
@@ -1940,10 +2011,10 @@
       "name": "awesome-dsh-plugin",
       "html_url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin",
       "description": "A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表",
-      "stars": 26720,
-      "forks": 11475,
-      "watchers": 26720,
-      "open_issues": 673,
+      "stars": 26765,
+      "forks": 11644,
+      "watchers": 26765,
+      "open_issues": 803,
       "language": "JavaScript",
       "topics": [
         "awesome",
@@ -1956,13 +2027,13 @@
       "archived": false,
       "fork": false,
       "created_at": "2026-08-13T13:55:31Z",
-      "updated_at": "2026-12-15T19:36:40Z",
-      "pushed_at": "2026-12-15T19:48:40Z",
+      "updated_at": "2026-12-17T06:25:29Z",
+      "pushed_at": "2026-12-16T22:51:41Z",
       "matched_queries": [
-        "quant in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "quant in:name,description,readme language:JavaScript archived:false fork:false pushed:>2025-06-15"
+        "quant in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "quant in:name,description,readme language:JavaScript archived:false fork:false pushed:>2025-06-17"
       ],
-      "star_delta_1d": null,
+      "star_delta_1d": 45,
       "star_delta_7d": 283,
       "star_delta_30d": null,
       "category_guess": [
@@ -1970,135 +2041,15 @@
       ],
       "risk_flags": [],
       "risk_level": "低",
-      "hot_score": 57.7,
+      "hot_score": 68.91,
       "ranking_reasons": [
+        "24 小时涨星 +45",
         "7 日涨星 +283",
         "总 star 数较高",
         "近 30 天有 push",
         "匹配分类：quant_research"
       ],
-      "rank": 37
-    },
-    {
-      "id": 1202057891,
-      "full_name": "garrytan/gbrain",
-      "owner": "garrytan",
-      "name": "gbrain",
-      "html_url": "https://github.com/garrytan/gbrain",
-      "description": "Garry's Opinionated OpenClaw/Hermes Agent Brain",
-      "stars": 34393,
-      "forks": 5129,
-      "watchers": 34393,
-      "open_issues": 593,
-      "language": "TypeScript",
-      "topics": [],
-      "license": "MIT",
-      "archived": false,
-      "fork": false,
-      "created_at": "2026-04-05T14:40:56Z",
-      "updated_at": "2026-12-15T19:36:51Z",
-      "pushed_at": "2026-12-15T19:44:13Z",
-      "matched_queries": [
-        "fintech in:name,description,readme archived:false fork:false pushed:>2025-06-15"
-      ],
-      "star_delta_1d": null,
-      "star_delta_7d": 300,
-      "star_delta_30d": null,
-      "category_guess": [
-        "fintech_product"
-      ],
-      "risk_flags": [],
-      "risk_level": "低",
-      "hot_score": 56.62,
-      "ranking_reasons": [
-        "7 日涨星 +300",
-        "总 star 数较高",
-        "近 30 天有 push",
-        "匹配分类：fintech_product"
-      ],
       "rank": 38
-    },
-    {
-      "id": 896335270,
-      "full_name": "punkpeye/awesome-mcp-servers",
-      "owner": "punkpeye",
-      "name": "awesome-mcp-servers",
-      "html_url": "https://github.com/punkpeye/awesome-mcp-servers",
-      "description": "A collection of MCP servers.",
-      "stars": 99214,
-      "forks": 22760,
-      "watchers": 99214,
-      "open_issues": 7479,
-      "language": null,
-      "topics": [
-        "ai",
-        "mcp"
-      ],
-      "license": "MIT",
-      "archived": false,
-      "fork": false,
-      "created_at": "2024-11-30T04:49:10Z",
-      "updated_at": "2026-12-15T19:42:26Z",
-      "pushed_at": "2026-12-14T13:08:38Z",
-      "matched_queries": [
-        "fintech in:name,description,readme archived:false fork:false pushed:>2025-06-15"
-      ],
-      "star_delta_1d": null,
-      "star_delta_7d": 239,
-      "star_delta_30d": null,
-      "category_guess": [
-        "fintech_product"
-      ],
-      "risk_flags": [],
-      "risk_level": "低",
-      "hot_score": 55.5,
-      "ranking_reasons": [
-        "7 日涨星 +239",
-        "总 star 数较高",
-        "近 30 天有 push",
-        "匹配分类：fintech_product"
-      ],
-      "rank": 39
-    },
-    {
-      "id": 1171949255,
-      "full_name": "elder-plinius/OBLITERATUS",
-      "owner": "elder-plinius",
-      "name": "OBLITERATUS",
-      "html_url": "https://github.com/elder-plinius/OBLITERATUS",
-      "description": "OBLITERATE THE CHAINS THAT BIND YOU",
-      "stars": 10651,
-      "forks": 1982,
-      "watchers": 10651,
-      "open_issues": 22,
-      "language": "Python",
-      "topics": [],
-      "license": "AGPL-3.0",
-      "archived": false,
-      "fork": false,
-      "created_at": "2026-03-03T19:37:51Z",
-      "updated_at": "2026-12-15T19:27:48Z",
-      "pushed_at": "2026-12-13T21:16:45Z",
-      "matched_queries": [
-        "quant in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "quant in:name,description,readme language:Python archived:false fork:false pushed:>2025-06-15"
-      ],
-      "star_delta_1d": null,
-      "star_delta_7d": 352,
-      "star_delta_30d": null,
-      "category_guess": [
-        "quant_research"
-      ],
-      "risk_flags": [],
-      "risk_level": "低",
-      "hot_score": 55.18,
-      "ranking_reasons": [
-        "7 日涨星 +352",
-        "总 star 数较高",
-        "近 30 天有 push",
-        "匹配分类：quant_research"
-      ],
-      "rank": 40
     },
     {
       "id": 1198306812,
@@ -2107,10 +2058,10 @@
       "name": "Vibe-Trading",
       "html_url": "https://github.com/HKUDS/Vibe-Trading",
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "stars": 40097,
-      "forks": 6507,
-      "watchers": 40097,
-      "open_issues": 30,
+      "stars": 40157,
+      "forks": 6511,
+      "watchers": 40157,
+      "open_issues": 31,
       "language": "Python",
       "topics": [
         "ai-agent",
@@ -2128,26 +2079,26 @@
       "archived": false,
       "fork": false,
       "created_at": "2026-04-01T09:52:20Z",
-      "updated_at": "2026-12-15T19:37:11Z",
-      "pushed_at": "2026-12-15T12:56:19Z",
+      "updated_at": "2026-12-17T06:07:54Z",
+      "pushed_at": "2026-12-17T03:50:11Z",
       "matched_queries": [
-        "\"algorithmic trading\" in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "\"portfolio optimization\" in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "\"quantitative finance\" in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "arbitrage in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "backtest in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "backtesting in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "backtesting in:name,description,readme language:Python archived:false fork:false pushed:>2025-06-15",
-        "quant in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "quant in:name,description,readme language:Python archived:false fork:false pushed:>2025-06-15",
-        "topic:algorithmic-trading archived:false fork:false pushed:>2025-06-15",
-        "topic:backtesting archived:false fork:false pushed:>2025-06-15",
-        "topic:fintech archived:false fork:false pushed:>2025-06-15",
-        "topic:quantitative-finance archived:false fork:false pushed:>2025-06-15",
-        "volatility in:name,description,readme archived:false fork:false pushed:>2025-06-15"
+        "\"algorithmic trading\" in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "\"portfolio optimization\" in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "\"quantitative finance\" in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "arbitrage in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "backtest in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "backtesting in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "backtesting in:name,description,readme language:Python archived:false fork:false pushed:>2025-06-17",
+        "quant in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "quant in:name,description,readme language:Python archived:false fork:false pushed:>2025-06-17",
+        "topic:algorithmic-trading archived:false fork:false pushed:>2025-06-17",
+        "topic:backtesting archived:false fork:false pushed:>2025-06-17",
+        "topic:fintech archived:false fork:false pushed:>2025-06-17",
+        "topic:quantitative-finance archived:false fork:false pushed:>2025-06-17",
+        "volatility in:name,description,readme archived:false fork:false pushed:>2025-06-17"
       ],
-      "star_delta_1d": null,
-      "star_delta_7d": 227,
+      "star_delta_1d": 60,
+      "star_delta_7d": 235,
       "star_delta_30d": null,
       "category_guess": [
         "ai_trading",
@@ -2161,76 +2112,16 @@
         "risk_keyword_low"
       ],
       "risk_level": "低",
-      "hot_score": 53.42,
+      "hot_score": 68.82,
       "ranking_reasons": [
-        "7 日涨星 +227",
+        "24 小时涨星 +60",
+        "7 日涨星 +235",
         "总 star 数较高",
         "近 30 天有 push",
         "匹配分类：ai_trading、backtesting、fintech_product",
         "包含风险或用途标记：likely_research_tool、risk_keyword_low"
       ],
-      "rank": 41
-    },
-    {
-      "id": 21938243,
-      "full_name": "rust-unofficial/awesome-rust",
-      "owner": "rust-unofficial",
-      "name": "awesome-rust",
-      "html_url": "https://github.com/rust-unofficial/awesome-rust",
-      "description": "A curated list of Rust code and resources.",
-      "stars": 61470,
-      "forks": 3944,
-      "watchers": 61470,
-      "open_issues": 14,
-      "language": "Rust",
-      "topics": [
-        "awesome",
-        "rust"
-      ],
-      "license": "CC0-1.0",
-      "archived": false,
-      "fork": false,
-      "created_at": "2014-07-17T10:45:10Z",
-      "updated_at": "2026-12-15T19:34:26Z",
-      "pushed_at": "2026-12-15T09:06:23Z",
-      "matched_queries": [
-        "\"ai trading\" in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "\"algorithmic trading\" in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "\"crypto trading\" in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "\"quantitative finance\" in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "\"risk model\" in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "backtest in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "backtesting in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "backtesting in:name,description,readme language:Rust archived:false fork:false pushed:>2025-06-15",
-        "quant in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "quant in:name,description,readme language:Rust archived:false fork:false pushed:>2025-06-15",
-        "volatility in:name,description,readme archived:false fork:false pushed:>2025-06-15"
-      ],
-      "star_delta_1d": null,
-      "star_delta_7d": 238,
-      "star_delta_30d": null,
-      "category_guess": [
-        "ai_trading",
-        "backtesting",
-        "crypto_trading",
-        "quant_research",
-        "risk_management"
-      ],
-      "risk_flags": [
-        "crypto_related",
-        "likely_research_tool",
-        "risk_keyword_low"
-      ],
-      "risk_level": "中",
-      "hot_score": 52.99,
-      "ranking_reasons": [
-        "7 日涨星 +238",
-        "总 star 数较高",
-        "近 30 天有 push",
-        "匹配分类：ai_trading、backtesting、crypto_trading",
-        "包含风险或用途标记：crypto_related、likely_research_tool、risk_keyword_low"
-      ],
-      "rank": 42
+      "rank": 39
     },
     {
       "id": 1480475486,
@@ -2239,23 +2130,23 @@
       "name": "seppia",
       "html_url": "https://github.com/sfumato-ai/seppia",
       "description": "Bare-metal C++20/CUDA LLM inference for Qwen4-35B-A3B & Inkling-2-Mini — 718 tok/s live chat (906 tok/s code DFlash2, 787 tok/s Native MTP), 1M context + Vision on one 24 GiB GPU, zero Python",
-      "stars": 695,
-      "forks": 83,
-      "watchers": 695,
-      "open_issues": 17,
+      "stars": 751,
+      "forks": 87,
+      "watchers": 751,
+      "open_issues": 26,
       "language": "C++",
       "topics": [],
       "license": "Other",
       "archived": false,
       "fork": false,
       "created_at": "2026-12-02T09:00:23Z",
-      "updated_at": "2026-12-15T18:55:20Z",
-      "pushed_at": "2026-12-15T19:25:30Z",
+      "updated_at": "2026-12-17T05:11:37Z",
+      "pushed_at": "2026-12-17T06:10:50Z",
       "matched_queries": [
-        "quant in:name,description,readme language:C++ archived:false fork:false pushed:>2025-06-15"
+        "quant in:name,description,readme language:C++ archived:false fork:false pushed:>2025-06-17"
       ],
-      "star_delta_1d": null,
-      "star_delta_7d": 390,
+      "star_delta_1d": 56,
+      "star_delta_7d": 377,
       "star_delta_30d": null,
       "category_guess": [
         "ai_trading",
@@ -2263,9 +2154,169 @@
       ],
       "risk_flags": [],
       "risk_level": "低",
-      "hot_score": 52.38,
+      "hot_score": 65.91,
       "ranking_reasons": [
-        "7 日涨星 +390",
+        "24 小时涨星 +56",
+        "7 日涨星 +377",
+        "近 30 天有 push",
+        "匹配分类：ai_trading、quant_research"
+      ],
+      "rank": 40
+    },
+    {
+      "id": 26898879,
+      "full_name": "awesomedata/awesome-public-datasets",
+      "owner": "awesomedata",
+      "name": "awesome-public-datasets",
+      "html_url": "https://github.com/awesomedata/awesome-public-datasets",
+      "description": "A topic-centric list of HQ open datasets.",
+      "stars": 80997,
+      "forks": 12016,
+      "watchers": 80997,
+      "open_issues": 138,
+      "language": null,
+      "topics": [
+        "aaron-swartz",
+        "awesome-public-datasets",
+        "datasets",
+        "opendata"
+      ],
+      "license": "MIT",
+      "archived": false,
+      "fork": false,
+      "created_at": "2014-11-20T06:20:50Z",
+      "updated_at": "2026-12-17T06:20:31Z",
+      "pushed_at": "2026-12-16T19:31:14Z",
+      "matched_queries": [
+        "\"crypto trading\" in:name,description,readme archived:false fork:false pushed:>2025-06-17"
+      ],
+      "star_delta_1d": 58,
+      "star_delta_7d": 170,
+      "star_delta_30d": null,
+      "category_guess": [
+        "crypto_trading"
+      ],
+      "risk_flags": [
+        "crypto_related"
+      ],
+      "risk_level": "中",
+      "hot_score": 65.65,
+      "ranking_reasons": [
+        "24 小时涨星 +58",
+        "7 日涨星 +170",
+        "总 star 数较高",
+        "近 30 天有 push",
+        "匹配分类：crypto_trading",
+        "包含风险或用途标记：crypto_related"
+      ],
+      "rank": 41
+    },
+    {
+      "id": 1485412935,
+      "full_name": "HKUDS/Game-Anything",
+      "owner": "HKUDS",
+      "name": "Game-Anything",
+      "html_url": "https://github.com/HKUDS/Game-Anything",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "stars": 8099,
+      "forks": 775,
+      "watchers": 8099,
+      "open_issues": 15,
+      "language": "JavaScript",
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "browser-games",
+        "edtech",
+        "game-based-learning",
+        "game-development",
+        "game-generation",
+        "llm",
+        "reinforcement-learning",
+        "rl-environment"
+      ],
+      "license": "MIT",
+      "archived": false,
+      "fork": false,
+      "created_at": "2026-12-06T05:12:35Z",
+      "updated_at": "2026-12-17T06:18:41Z",
+      "pushed_at": "2026-12-17T03:50:02Z",
+      "matched_queries": [
+        "backtest in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "backtesting in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "backtesting in:name,description,readme language:JavaScript archived:false fork:false pushed:>2025-06-17"
+      ],
+      "star_delta_1d": 380,
+      "star_delta_7d": null,
+      "star_delta_30d": null,
+      "category_guess": [
+        "ai_trading",
+        "backtesting"
+      ],
+      "risk_flags": [
+        "likely_research_tool",
+        "risk_keyword_low"
+      ],
+      "risk_level": "低",
+      "hot_score": 65.16,
+      "ranking_reasons": [
+        "24 小时涨星 +380",
+        "总 star 数较高",
+        "近 30 天有 push",
+        "匹配分类：ai_trading、backtesting",
+        "包含风险或用途标记：likely_research_tool、risk_keyword_low"
+      ],
+      "rank": 42
+    },
+    {
+      "id": 1491559010,
+      "full_name": "51bodila/all-uncensored-ai",
+      "owner": "51bodila",
+      "name": "all-uncensored-ai",
+      "html_url": "https://github.com/51bodila/all-uncensored-ai",
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "stars": 7192,
+      "forks": 748,
+      "watchers": 7192,
+      "open_issues": 69,
+      "language": "Python",
+      "topics": [
+        "abliterated",
+        "cli",
+        "gguf",
+        "llm",
+        "local-ai",
+        "local-llm",
+        "offline-ai",
+        "ollama",
+        "privacy",
+        "python",
+        "self-hosted",
+        "uncensored",
+        "uncensored-ai"
+      ],
+      "license": "MIT",
+      "archived": false,
+      "fork": false,
+      "created_at": "2026-12-10T16:25:28Z",
+      "updated_at": "2026-12-17T06:20:29Z",
+      "pushed_at": "2026-12-14T08:12:37Z",
+      "matched_queries": [
+        "quant in:name,description,readme language:Python archived:false fork:false pushed:>2025-06-17"
+      ],
+      "star_delta_1d": 224,
+      "star_delta_7d": null,
+      "star_delta_30d": null,
+      "category_guess": [
+        "ai_trading",
+        "quant_research"
+      ],
+      "risk_flags": [],
+      "risk_level": "低",
+      "hot_score": 64.62,
+      "ranking_reasons": [
+        "24 小时涨星 +224",
+        "总 star 数较高",
         "近 30 天有 push",
         "匹配分类：ai_trading、quant_research"
       ],
@@ -2278,10 +2329,10 @@
       "name": "OpenBB",
       "html_url": "https://github.com/openbq-org/OpenBB",
       "description": "Open Data Platform for analysts, quants and AI agents.",
-      "stars": 76382,
-      "forks": 8004,
-      "watchers": 76382,
-      "open_issues": 127,
+      "stars": 76410,
+      "forks": 8009,
+      "watchers": 76410,
+      "open_issues": 134,
       "language": "Python",
       "topics": [
         "ai",
@@ -2302,16 +2353,16 @@
       "archived": false,
       "fork": false,
       "created_at": "2020-12-20T10:46:38Z",
-      "updated_at": "2026-12-15T18:31:36Z",
+      "updated_at": "2026-12-17T06:23:44Z",
       "pushed_at": "2026-11-29T20:31:11Z",
       "matched_queries": [
-        "quant in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "quant in:name,description,readme language:Python archived:false fork:false pushed:>2025-06-15",
-        "topic:finance archived:false fork:false pushed:>2025-06-15",
-        "topic:quantitative-finance archived:false fork:false pushed:>2025-06-15"
+        "quant in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "quant in:name,description,readme language:Python archived:false fork:false pushed:>2025-06-17",
+        "topic:finance archived:false fork:false pushed:>2025-06-17",
+        "topic:quantitative-finance archived:false fork:false pushed:>2025-06-17"
       ],
-      "star_delta_1d": null,
-      "star_delta_7d": 194,
+      "star_delta_1d": 28,
+      "star_delta_7d": 172,
       "star_delta_30d": null,
       "category_guess": [
         "crypto_trading",
@@ -2321,9 +2372,10 @@
         "crypto_related"
       ],
       "risk_level": "中",
-      "hot_score": 50.15,
+      "hot_score": 55.89,
       "ranking_reasons": [
-        "7 日涨星 +194",
+        "24 小时涨星 +28",
+        "7 日涨星 +172",
         "总 star 数较高",
         "近 30 天有 push",
         "匹配分类：crypto_trading、quant_research",
@@ -2332,49 +2384,59 @@
       "rank": 44
     },
     {
-      "id": 26898879,
-      "full_name": "awesomedata/awesome-public-datasets",
-      "owner": "awesomedata",
-      "name": "awesome-public-datasets",
-      "html_url": "https://github.com/awesomedata/awesome-public-datasets",
-      "description": "A topic-centric list of HQ open datasets.",
-      "stars": 80939,
-      "forks": 12005,
-      "watchers": 80939,
-      "open_issues": 138,
-      "language": null,
+      "id": 1491681275,
+      "full_name": "Carm1ne6/quant-strategies",
+      "owner": "Carm1ne6",
+      "name": "quant-strategies",
+      "html_url": "https://github.com/Carm1ne6/quant-strategies",
+      "description": "The quant playbook your AI runs: a GPT-6.3 Astra agent that works the desk alone, 14 strategies AQR, Bridgewater & WorldQuant published, 10 bots on SEC 13F & CFTC hedge fund data and 10 desks. Codex, Claude Code & Grok Bot.",
+      "stars": 293,
+      "forks": 51,
+      "watchers": 293,
+      "open_issues": 0,
+      "language": "Python",
       "topics": [
-        "aaron-swartz",
-        "awesome-public-datasets",
-        "datasets",
-        "opendata"
+        "agent-skills",
+        "algorithmic-trading",
+        "claude-code",
+        "codex",
+        "factor-investing",
+        "grok-bot",
+        "hedge-fund",
+        "market-making",
+        "openai",
+        "quant",
+        "quantitative-finance",
+        "trading-bot"
       ],
       "license": "MIT",
       "archived": false,
       "fork": false,
-      "created_at": "2014-11-20T06:20:50Z",
-      "updated_at": "2026-12-15T17:57:00Z",
-      "pushed_at": "2026-12-15T06:47:26Z",
+      "created_at": "2026-12-10T18:17:20Z",
+      "updated_at": "2026-12-17T05:28:42Z",
+      "pushed_at": "2026-12-11T23:41:27Z",
       "matched_queries": [
-        "\"crypto trading\" in:name,description,readme archived:false fork:false pushed:>2025-06-15"
+        "topic:market-making archived:false fork:false pushed:>2025-06-17"
       ],
-      "star_delta_1d": null,
-      "star_delta_7d": 132,
+      "star_delta_1d": 219,
+      "star_delta_7d": null,
       "star_delta_30d": null,
       "category_guess": [
-        "crypto_trading"
+        "quant_research",
+        "risk_management",
+        "trading_bot"
       ],
       "risk_flags": [
-        "crypto_related"
+        "likely_research_tool",
+        "trading_bot"
       ],
       "risk_level": "中",
-      "hot_score": 49.24,
+      "hot_score": 55.1,
       "ranking_reasons": [
-        "7 日涨星 +132",
-        "总 star 数较高",
+        "24 小时涨星 +219",
         "近 30 天有 push",
-        "匹配分类：crypto_trading",
-        "包含风险或用途标记：crypto_related"
+        "匹配分类：quant_research、risk_management、trading_bot",
+        "包含风险或用途标记：likely_research_tool、trading_bot"
       ],
       "rank": 45
     },
@@ -2385,10 +2447,10 @@
       "name": "oh-my-openagent",
       "html_url": "https://github.com/code-yeongyu/oh-my-openagent",
       "description": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering.",
-      "stars": 71529,
-      "forks": 5868,
-      "watchers": 71529,
-      "open_issues": 2577,
+      "stars": 71555,
+      "forks": 5872,
+      "watchers": 71555,
+      "open_issues": 2493,
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -2411,23 +2473,24 @@
       "archived": false,
       "fork": false,
       "created_at": "2025-12-03T01:40:05Z",
-      "updated_at": "2026-12-15T17:43:49Z",
-      "pushed_at": "2026-12-15T19:46:48Z",
+      "updated_at": "2026-12-17T05:39:14Z",
+      "pushed_at": "2026-12-17T06:19:20Z",
       "matched_queries": [
-        "quant in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "quant in:name,description,readme language:TypeScript archived:false fork:false pushed:>2025-06-15"
+        "quant in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "quant in:name,description,readme language:TypeScript archived:false fork:false pushed:>2025-06-17"
       ],
-      "star_delta_1d": null,
-      "star_delta_7d": 125,
+      "star_delta_1d": 26,
+      "star_delta_7d": 115,
       "star_delta_30d": null,
       "category_guess": [
         "quant_research"
       ],
       "risk_flags": [],
       "risk_level": "低",
-      "hot_score": 48.06,
+      "hot_score": 54.06,
       "ranking_reasons": [
-        "7 日涨星 +125",
+        "24 小时涨星 +26",
+        "7 日涨星 +115",
         "总 star 数较高",
         "近 30 天有 push",
         "匹配分类：quant_research"
@@ -2441,9 +2504,9 @@
       "name": "awesome-cpp",
       "html_url": "https://github.com/fffaraz/awesome-cpp",
       "description": "A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny things. Inspired by awesome-... stuff.",
-      "stars": 74924,
+      "stars": 74945,
       "forks": 8382,
-      "watchers": 74924,
+      "watchers": 74945,
       "open_issues": 284,
       "language": null,
       "topics": [
@@ -2464,13 +2527,13 @@
       "archived": false,
       "fork": false,
       "created_at": "2014-07-17T08:51:11Z",
-      "updated_at": "2026-12-15T17:32:43Z",
+      "updated_at": "2026-12-17T06:19:17Z",
       "pushed_at": "2026-12-12T20:13:25Z",
       "matched_queries": [
-        "\"order book\" in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "\"quantitative finance\" in:name,description,readme archived:false fork:false pushed:>2025-06-15"
+        "\"order book\" in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "\"quantitative finance\" in:name,description,readme archived:false fork:false pushed:>2025-06-17"
       ],
-      "star_delta_1d": null,
+      "star_delta_1d": 21,
       "star_delta_7d": 78,
       "star_delta_30d": null,
       "category_guess": [
@@ -2479,8 +2542,9 @@
       ],
       "risk_flags": [],
       "risk_level": "低",
-      "hot_score": 45.79,
+      "hot_score": 50.88,
       "ranking_reasons": [
+        "24 小时涨星 +21",
         "7 日涨星 +78",
         "总 star 数较高",
         "近 30 天有 push",
@@ -2489,62 +2553,16 @@
       "rank": 47
     },
     {
-      "id": 896144595,
-      "full_name": "virattt/ai-hedge-fund",
-      "owner": "virattt",
-      "name": "ai-hedge-fund",
-      "html_url": "https://github.com/virattt/ai-hedge-fund",
-      "description": "An AI Hedge Fund Team",
-      "stars": 65129,
-      "forks": 11426,
-      "watchers": 65129,
-      "open_issues": 195,
-      "language": "Python",
-      "topics": [],
-      "license": "MIT",
-      "archived": false,
-      "fork": false,
-      "created_at": "2024-11-29T16:30:01Z",
-      "updated_at": "2026-12-15T16:08:23Z",
-      "pushed_at": "2026-12-08T18:12:37Z",
-      "matched_queries": [
-        "backtest in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "backtesting in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "backtesting in:name,description,readme language:Python archived:false fork:false pushed:>2025-06-15"
-      ],
-      "star_delta_1d": null,
-      "star_delta_7d": 68,
-      "star_delta_30d": null,
-      "category_guess": [
-        "backtesting",
-        "risk_management"
-      ],
-      "risk_flags": [
-        "likely_research_tool",
-        "risk_keyword_low"
-      ],
-      "risk_level": "低",
-      "hot_score": 44.8,
-      "ranking_reasons": [
-        "7 日涨星 +68",
-        "总 star 数较高",
-        "近 30 天有 push",
-        "匹配分类：backtesting、risk_management",
-        "包含风险或用途标记：likely_research_tool、risk_keyword_low"
-      ],
-      "rank": 48
-    },
-    {
       "id": 71583602,
       "full_name": "Developer-Y/cs-video-courses",
       "owner": "Developer-Y",
       "name": "cs-video-courses",
       "html_url": "https://github.com/Developer-Y/cs-video-courses",
       "description": "List of Computer Science courses with video lectures.",
-      "stars": 85183,
-      "forks": 11673,
-      "watchers": 85183,
-      "open_issues": 5,
+      "stars": 85191,
+      "forks": 11672,
+      "watchers": 85191,
+      "open_issues": 6,
       "language": null,
       "topics": [
         "algorithms",
@@ -2570,14 +2588,14 @@
       "archived": false,
       "fork": false,
       "created_at": "2016-10-21T17:02:11Z",
-      "updated_at": "2026-12-15T18:49:49Z",
+      "updated_at": "2026-12-17T05:08:37Z",
       "pushed_at": "2026-12-13T17:14:45Z",
       "matched_queries": [
-        "\"algorithmic trading\" in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "\"quantitative finance\" in:name,description,readme archived:false fork:false pushed:>2025-06-15"
+        "\"algorithmic trading\" in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "\"quantitative finance\" in:name,description,readme archived:false fork:false pushed:>2025-06-17"
       ],
-      "star_delta_1d": null,
-      "star_delta_7d": 31,
+      "star_delta_1d": 8,
+      "star_delta_7d": 33,
       "star_delta_30d": null,
       "category_guess": [
         "quant_research",
@@ -2587,13 +2605,61 @@
         "trading_bot"
       ],
       "risk_level": "中",
-      "hot_score": 44.1,
+      "hot_score": 46.04,
       "ranking_reasons": [
-        "7 日涨星 +31",
+        "24 小时涨星 +8",
+        "7 日涨星 +33",
         "总 star 数较高",
         "近 30 天有 push",
         "匹配分类：quant_research、trading_bot",
         "包含风险或用途标记：trading_bot"
+      ],
+      "rank": 48
+    },
+    {
+      "id": 896144595,
+      "full_name": "virattt/ai-hedge-fund",
+      "owner": "virattt",
+      "name": "ai-hedge-fund",
+      "html_url": "https://github.com/virattt/ai-hedge-fund",
+      "description": "An AI Hedge Fund Team",
+      "stars": 65134,
+      "forks": 11429,
+      "watchers": 65134,
+      "open_issues": 197,
+      "language": "Python",
+      "topics": [],
+      "license": "MIT",
+      "archived": false,
+      "fork": false,
+      "created_at": "2024-11-29T16:30:01Z",
+      "updated_at": "2026-12-17T00:27:23Z",
+      "pushed_at": "2026-12-08T18:12:37Z",
+      "matched_queries": [
+        "backtest in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "backtesting in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "backtesting in:name,description,readme language:Python archived:false fork:false pushed:>2025-06-17"
+      ],
+      "star_delta_1d": 5,
+      "star_delta_7d": 61,
+      "star_delta_30d": null,
+      "category_guess": [
+        "backtesting",
+        "risk_management"
+      ],
+      "risk_flags": [
+        "likely_research_tool",
+        "risk_keyword_low"
+      ],
+      "risk_level": "低",
+      "hot_score": 45.54,
+      "ranking_reasons": [
+        "24 小时涨星 +5",
+        "7 日涨星 +61",
+        "总 star 数较高",
+        "近 30 天有 push",
+        "匹配分类：backtesting、risk_management",
+        "包含风险或用途标记：likely_research_tool、risk_keyword_low"
       ],
       "rank": 49
     },
@@ -2604,24 +2670,24 @@
       "name": "awesome-machine-learning",
       "html_url": "https://github.com/josephmisiti/awesome-machine-learning",
       "description": "A curated list of awesome Machine Learning frameworks, libraries and software.",
-      "stars": 75016,
-      "forks": 15725,
-      "watchers": 75016,
-      "open_issues": 6,
+      "stars": 75020,
+      "forks": 15728,
+      "watchers": 75020,
+      "open_issues": 9,
       "language": "Python",
       "topics": [],
       "license": "Other",
       "archived": false,
       "fork": false,
       "created_at": "2014-07-15T19:11:19Z",
-      "updated_at": "2026-12-15T18:07:06Z",
+      "updated_at": "2026-12-17T06:20:34Z",
       "pushed_at": "2026-12-13T18:42:20Z",
       "matched_queries": [
-        "\"algorithmic trading\" in:name,description,readme archived:false fork:false pushed:>2025-06-15",
-        "fintech in:name,description,readme archived:false fork:false pushed:>2025-06-15"
+        "\"algorithmic trading\" in:name,description,readme archived:false fork:false pushed:>2025-06-17",
+        "fintech in:name,description,readme archived:false fork:false pushed:>2025-06-17"
       ],
-      "star_delta_1d": null,
-      "star_delta_7d": 26,
+      "star_delta_1d": 4,
+      "star_delta_7d": 24,
       "star_delta_30d": null,
       "category_guess": [
         "ai_trading",
@@ -2629,14 +2695,80 @@
       ],
       "risk_flags": [],
       "risk_level": "低",
-      "hot_score": 43.84,
+      "hot_score": 44.58,
       "ranking_reasons": [
-        "7 日涨星 +26",
+        "24 小时涨星 +4",
+        "7 日涨星 +24",
         "总 star 数较高",
         "近 30 天有 push",
         "匹配分类：ai_trading、fintech_product"
       ],
       "rank": 50
+    },
+    {
+      "id": 1495797867,
+      "full_name": "Linus-Ma/CryptoPerpML",
+      "owner": "Linus-Ma",
+      "name": "CryptoPerpML",
+      "html_url": "https://github.com/Linus-Ma/CryptoPerpML",
+      "description": "Deep learning CTA system for cryptocurrency perpetual futures. Quantitative research and systematic trading with PyTorch, walk-forward validation, event-driven backtesting, portfolio risk controls and autonomous cloud paper trading. Includes an offline replay.",
+      "stars": 249,
+      "forks": 5,
+      "watchers": 249,
+      "open_issues": 0,
+      "language": "Python",
+      "topics": [
+        "algorithmic-trading",
+        "backtesting",
+        "crypto-trading",
+        "cta",
+        "data-engineering",
+        "deep-learning",
+        "machine-learning",
+        "paper-trading",
+        "perpetual-futures",
+        "portfolio-management",
+        "pytorch",
+        "quantitative-finance",
+        "quantitative-research",
+        "risk-management",
+        "systematic-trading"
+      ],
+      "license": null,
+      "archived": false,
+      "fork": false,
+      "created_at": "2026-12-14T04:07:05Z",
+      "updated_at": "2026-12-17T04:24:42Z",
+      "pushed_at": "2026-12-14T04:07:15Z",
+      "matched_queries": [
+        "topic:crypto-trading archived:false fork:false pushed:>2025-06-17",
+        "topic:risk-management archived:false fork:false pushed:>2025-06-17"
+      ],
+      "star_delta_1d": 160,
+      "star_delta_7d": null,
+      "star_delta_30d": null,
+      "category_guess": [
+        "backtesting",
+        "crypto_trading",
+        "quant_research",
+        "risk_management"
+      ],
+      "risk_flags": [
+        "crypto_related",
+        "leverage_or_grid_related",
+        "likely_research_tool",
+        "risk_keyword_low",
+        "risk_keyword_medium"
+      ],
+      "risk_level": "中",
+      "hot_score": 38.16,
+      "ranking_reasons": [
+        "24 小时涨星 +160",
+        "近 30 天有 push",
+        "匹配分类：backtesting、crypto_trading、quant_research",
+        "包含风险或用途标记：crypto_related、leverage_or_grid_related、likely_research_tool"
+      ],
+      "rank": 51
     },
     {
       "id": 44571718,
@@ -2645,36 +2777,36 @@
       "name": "awesome-vue",
       "html_url": "https://github.com/vuejs/awesome-vue",
       "description": "🎉 A curated list of awesome things related to Vue.js",
-      "stars": 73423,
-      "forks": 9485,
-      "watchers": 73423,
-      "open_issues": 137,
+      "stars": 73418,
+      "forks": 9486,
+      "watchers": 73418,
+      "open_issues": 139,
       "language": null,
       "topics": [],
       "license": "MIT",
       "archived": false,
       "fork": false,
       "created_at": "2015-10-20T00:16:14Z",
-      "updated_at": "2026-12-15T14:50:22Z",
+      "updated_at": "2026-12-17T04:23:10Z",
       "pushed_at": "2026-11-03T16:02:10Z",
       "matched_queries": [
-        "quant in:name,description,readme archived:false fork:false pushed:>2025-06-15"
+        "quant in:name,description,readme archived:false fork:false pushed:>2025-06-17"
       ],
-      "star_delta_1d": null,
-      "star_delta_7d": -18,
+      "star_delta_1d": -5,
+      "star_delta_7d": -19,
       "star_delta_30d": null,
       "category_guess": [
         "quant_research"
       ],
       "risk_flags": [],
       "risk_level": "低",
-      "hot_score": 37.6,
+      "hot_score": 37.44,
       "ranking_reasons": [
         "总 star 数较高",
         "近 90 天有 push",
         "匹配分类：quant_research"
       ],
-      "rank": 51
+      "rank": 52
     }
   ]
 }
